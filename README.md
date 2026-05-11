@@ -7,9 +7,6 @@
 
 A **modular, production-grade data pipeline** that builds a **Scientific Knowledge Graph (SKG)** from NeurIPS conference papers. The pipeline ingests metadata from OpenReview, enriches it with ArXiv and CSO topic data, validates and deduplicates records, downloads and parses PDFs, extracts semantic entities using LLMs, and exports the final knowledge graph to RDF format and GraphDB.
 
-> **Thesis project** — Ho Chi Minh City Open University (OU).  
-> Developed entirely from scratch (Phase 2 greenfield) using **Hexagonal Architecture**, **Data Projection**, and **contract-first design** with Pydantic v2.
-
 ---
 
 ## Table of Contents
@@ -480,14 +477,3 @@ deploy/                        # Deployment kits
 ## License
 
 MIT License.
-
----
-
-## Authors
-
-- **Duy Huynh** — [2251012049duy@ou.edu.vn](mailto:2251012049duy@ou.edu.vn)  
-  Ho Chi Minh City Open University, Faculty of Information Technology
-
----
-
-*Built with Python 3.12, Pydantic v2, MongoDB, and ❤️.*
