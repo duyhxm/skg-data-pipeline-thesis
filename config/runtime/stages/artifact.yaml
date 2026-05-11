@@ -1,0 +1,61 @@
+pdf_download:
+  enabled: true
+  batch_size: 100
+  workers: 1
+  concurrency_batch_size: 25
+  split_pdf: true
+  openreview_sdk_enabled: true
+  openreview_accounts: []
+  openreview_sdk_max_retries: 3
+  openreview_sdk_retry_backoff_seconds: 0.8
+  openreview_requeue_max_attempts: 2
+  openreview_retryable_status_codes:
+    - 429
+    - 500
+    - 502
+    - 503
+    - 504
+  storage_path_template: "{database_name}/{primary_source}/{venue_name}/{venue_track}/{publication_year}/{paper_id}"
+  request:
+    connect_timeout_seconds: 3.0
+    read_timeout_seconds: 30.0
+  retry:
+    max_retries: 4
+    initial_delay_seconds: 1.0
+    backoff_factor: 2.0
+    max_delay_seconds: 16.0
+    retry_on_status_codes:
+      - 429
+      - 500
+      - 502
+      - 503
+      - 504
+
+pdf_parsing:
+  enabled: true
+  batch_size: 100
+  workers: 2
+  concurrency_batch_size: 10
+  docling_concurrency_mode: process_pool_safe
+  docling_max_workers: 4
+  process_start_method: spawn
+  process_task_timeout_seconds: 180
+  shutdown_drain_timeout_seconds: 300
+  failure_rate_degrade_threshold: 0.5
+  allow_auto_degrade: false
+  parse_parts:
+    - p1
+    - rest
+  parser_engine: docling
+  do_ocr: false
+  do_table_structure: true
+  # Accelerator: cpu (default, safest), cuda (Kaggle/GPU host), mps (Apple), auto.
+  # When 'cuda' is requested but torch.cuda.is_available() is False, the adapter raises
+  # PdfParseEngineError instead of silently falling back to CPU.
+  accelerator_device: cpu
+  accelerator_num_threads: null
+  # Multi-GPU (process pool only): e.g. [0, 1] pins each worker to one physical GPU via
+  # CUDA_VISIBLE_DEVICES before Docling loads. Requires docling_concurrency_mode: process_pool_safe
+  # and accelerator_device: cuda. Omit or null for single-GPU / default visibility.
+  # process_cuda_device_ids: null
+  storage_path_template: "{database_name}/{primary_source}/{venue_name}/{venue_track}/{publication_year}/{paper_id}"

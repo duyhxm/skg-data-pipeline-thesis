@@ -1,0 +1,32 @@
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://example.org/skg/> .
+
+ex:paper_bad a skg:ScholarlyWork ;
+    dcterms:title "RDF-star invalid" ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    skg:hasAuthor ex:author_bad ;
+    skg:hasIdentifier ex:doi_scheme ;
+    skg:hasSourceTopic ex:topic_bad .
+
+ex:author_bad a skg:Person ;
+    schema:name "Bob" .
+
+ex:doi_scheme a skg:IdentifierScheme .
+ex:topic_bad a skg:SourceTopic .
+
+<< ex:paper_bad skg:hasIdentifier ex:doi_scheme >>
+    skg:hasIdentifierValue "10.1000/bad.1" ;
+    skg:hasIdentifierValue "10.1000/bad.duplicate" .
+
+<< ex:paper_bad skg:hasSourceTopic ex:topic_bad >>
+    skg:confidenceScore "1.40"^^xsd:decimal .
+
+# Invalid RDF-star target typing and predicate for fallback policy checks.
+<< ex:author_bad skg:hasIdentifier ex:doi_scheme >>
+    skg:hasIdentifierValue "10.1000/bad.person-subject" .
+
+<< ex:paper_bad skg:mentions ex:topic_bad >>
+    skg:sourceSystem "arxiv_api" .

@@ -1,0 +1,2 @@
+Extract markdown from the provided scientific PDF while preserving section headers, equation blocks, and citation markers.
+Return deterministic output with stable heading levels and without speculative expansions.

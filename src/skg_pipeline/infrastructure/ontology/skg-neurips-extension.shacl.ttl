@@ -1,0 +1,20 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix skg-neurips: <https://duyhxm.github.io/skg-ontology/neurips#> .
+
+skg-neurips:NeuripsWorkShape a sh:NodeShape ;
+    sh:targetClass skg:ScholarlyWork ;
+    sh:property [
+        sh:path skg-neurips:hasNeuripsTrack ;
+        sh:class skg-neurips:NeuripsTrack ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "If present, skg-neurips:hasNeuripsTrack should target skg-neurips:NeuripsTrack."@en ;
+    ] ;
+    sh:property [
+        sh:path skg-neurips:hasNeuripsPresentationType ;
+        sh:class skg-neurips:NeuripsPresentationType ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "If present, skg-neurips:hasNeuripsPresentationType should target skg-neurips:NeuripsPresentationType."@en ;
+    ] .

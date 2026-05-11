@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../schemas/runtime/task_model_profile.schema.json
+task: entity_extraction
+default_model_id: entity.openai.gpt4o-mini
+candidate_model_ids:
+  - entity.openai.gpt4o-mini
+evaluation_metric_ids:
+  - macro_precision
+  - schema_valid_rate

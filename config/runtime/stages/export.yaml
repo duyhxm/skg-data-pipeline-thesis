@@ -1,0 +1,64 @@
+rdf_converter:
+  enabled: true
+  batch_size: 200
+  output:
+    output_dir: data/pipeline
+    base_iri_resource: "https://duyhxm.github.io/skg-ontology/resource/core/"
+    base_iri_by_venue:
+      neurips: "https://duyhxm.github.io/skg-ontology/resource/neurips/"
+  mappers:
+    core:
+      enabled: true
+      emit_author_keywords: true
+      keyword_normalize: "lowercase_strip"
+      keyword_min_length: 2
+      keyword_language_tag: "en"
+    source:
+      enabled: true
+    affiliations:
+      enabled: true
+      emit_organization_type: false
+    semantics:
+      enabled: true
+      emit_predicate_invalid_warnings: true
+    citations:
+      enabled: true
+  canonical_identifier_priority:
+    - doi
+    - arxiv
+    - openreview
+  venue_mappings:
+    neurips:
+      track_mapping:
+        main: "skgr-neurips:trackMain"
+        datasets and benchmarks: "skgr-neurips:trackDatasetsAndBenchmarks"
+      presentation_mapping:
+        Oral: "skgr-neurips:presentationOral"
+        Poster: "skgr-neurips:presentationPoster"
+        Spotlight: "skgr-neurips:presentationSpotlight"
+  store_backend: "disk"
+  store_path: null
+
+graphdb_loader:
+  enabled: true
+  batch_size: 5000
+  graphdb:
+    endpoint_url: "http://localhost:7200"
+    repository_id_template: "skg-{venue}"
+    username: null
+    password_env: null
+  auto_create_repo: true
+  clear_before_load: false
+  ontology:
+    core_ttl: "src/skg_pipeline/infrastructure/ontology/skg-core.ttl"
+    extension_ttl_by_venue:
+      neurips: "src/skg_pipeline/infrastructure/ontology/skg-neurips-extension.ttl"
+    seed:
+      enabled: true
+      seed_ttl_by_venue:
+        neurips: "src/skg_pipeline/infrastructure/ontology/skg-neurips-seed.ttl"
+  output:
+    base_dir: "data/pipeline"
+    rdf_run_id: null
+  timeout_seconds: 300
+  max_retries: 0

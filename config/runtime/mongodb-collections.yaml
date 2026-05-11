@@ -1,0 +1,96 @@
+# Stage 1 (Ingest pipeline) collections schema
+# Single source of truth for all MongoDB collection definitions including indexes and TTL
+# Loaded by MongoDBInitializer to automatically create/validate collections during init
+
+collections:
+  # Tier 1: Domain data
+  papers:
+    description: "Core paper documents with NeurIPS metadata"
+    tier: "domain"
+    indexes:
+      - name: "canonical_id_unique"
+        fields: { canonical_id: 1 }
+        unique: true
+      - name: "arxiv_id_index"
+        fields: { arxiv_id: 1 }
+      - name: "openreview_id_index"
+        fields: { openreview_id: 1 }
+      - name: "pipeline_stage_index"
+        fields: { pipeline_stage: 1 }
+      - name: "created_at_index"
+        fields: { created_at: 1 }
+    validation: null
+
+  # Tier 2: Evidence/LLM outputs
+  raw_responses:
+    description: "Raw LLM API responses for entity extraction, relation extraction"
+    tier: "evidence"
+    indexes:
+      - name: "paper_id_index"
+        fields: { paper_id: 1 }
+      - name: "extraction_type_index"
+        fields: { extraction_type: 1 }
+      - name: "model_index"
+        fields: { model: 1 }
+      - name: "created_at_index"
+        fields: { created_at: 1 }
+      - name: "model_created_compound"
+        fields: { model: 1, created_at: -1 }
+    validation: null
+
+  # Tier 3: Operations metadata
+  pipeline_runs:
+    description: "Pipeline execution records (when ran, what stage, status)"
+    tier: "operations"
+    indexes:
+      - name: "run_id_unique"
+        fields: { run_id: 1 }
+        unique: true
+      - name: "status_index"
+        fields: { status: 1 }
+      - name: "status_created_compound"
+        fields: { status: 1, created_at: -1 }
+    ttl:
+      field: "created_at"
+      seconds: 2592000  # 30 days
+
+  stage_executions:
+    description: "Stage-level execution records"
+    tier: "operations"
+    indexes:
+      - name: "run_id_index"
+        fields: { run_id: 1 }
+      - name: "stage_index"
+        fields: { stage: 1 }
+      - name: "status_index"
+        fields: { status: 1 }
+      - name: "run_stage_compound"
+        fields: { run_id: 1, stage: 1 }
+    validation: null
+
+  # Tier 4: Review & export
+  review_items:
+    description: "Items flagged for human review (quality issues, confidence < threshold)"
+    tier: "review"
+    indexes:
+      - name: "status_index"
+        fields: { status: 1 }
+      - name: "review_type_index"
+        fields: { review_type: 1 }
+      - name: "created_at_index"
+        fields: { created_at: 1 }
+      - name: "status_type_compound"
+        fields: { status: 1, review_type: 1 }
+    validation: null
+
+  review_decisions:
+    description: "Human decision records for reviewed items"
+    tier: "review"
+    indexes:
+      - name: "review_item_id_index"
+        fields: { review_item_id: 1 }
+      - name: "decided_at_index"
+        fields: { decided_at: 1 }
+      - name: "reviewer_id_index"
+        fields: { reviewer_id: 1 }
+    validation: null

@@ -1,0 +1,193 @@
+{
+  "timestamp": "2026-04-20T16:56:44.822686",
+  "api_inspection": {
+    "client_class": {
+      "class_name": "arxiv.Client",
+      "module": "arxiv",
+      "methods": {
+        "results": {
+          "signature": "(search: 'Search', offset: 'int' = 0) -> 'Iterator[Result]'",
+          "docstring": "Uses this client configuration to fetch one page of the search results\nat a time, yielding the parsed `Result`s, until `max_results` results\nhave been yielded or there are no more search results.\n\nIf "
+        }
+      }
+    },
+    "search_class": {
+      "class": "arxiv.Search",
+      "signature": "(query: 'str' = '', id_list: 'list[str] | None' = None, max_results: 'int | None' = None, sort_by: 'SortCriterion' = <SortCriterion.Relevance: 'relevance'>, sort_order: 'SortOrder' = <SortOrder.Descending: 'descending'>)",
+      "parameters": {
+        "query": {
+          "annotation": "str",
+          "default": "",
+          "kind": "POSITIONAL_OR_KEYWORD"
+        },
+        "id_list": {
+          "annotation": "list[str] | None",
+          "default": "None",
+          "kind": "POSITIONAL_OR_KEYWORD"
+        },
+        "max_results": {
+          "annotation": "int | None",
+          "default": "None",
+          "kind": "POSITIONAL_OR_KEYWORD"
+        },
+        "sort_by": {
+          "annotation": "SortCriterion",
+          "default": "SortCriterion.Relevance",
+          "kind": "POSITIONAL_OR_KEYWORD"
+        },
+        "sort_order": {
+          "annotation": "SortOrder",
+          "default": "SortOrder.Descending",
+          "kind": "POSITIONAL_OR_KEYWORD"
+        }
+      },
+      "docstring": "A specification for a search of arXiv's database.\n\nTo run a search, use `Search.run` to use a default client or `Client.run`\nwith a specific client."
+    },
+    "result_schema": {
+      "class": "arxiv.Result",
+      "fields": {
+        "authors": {
+          "type": "list",
+          "sample_value": [
+            {
+              "__type": "Author",
+              "__module": "arxiv",
+              "repr": "Luke Melas-Kyriazi"
+            }
+          ],
+          "is_none": false
+        },
+        "categories": {
+          "type": "list",
+          "sample_value": [
+            "cs.CV"
+          ],
+          "is_none": false
+        },
+        "comment": {
+          "type": "str",
+          "sample_value": "Short Technical Report. GitHub: https://github.com/lukemelas/do-you-even-need-attention",
+          "is_none": false
+        },
+        "doi": {
+          "type": "NoneType",
+          "sample_value": null,
+          "is_none": true
+        },
+        "entry_id": {
+          "type": "str",
+          "sample_value": "http://arxiv.org/abs/2105.02723v1",
+          "is_none": false
+        },
+        "journal_ref": {
+          "type": "NoneType",
+          "sample_value": null,
+          "is_none": true
+        },
+        "links": {
+          "type": "list",
+          "sample_value": [
+            {
+              "__type": "Link",
+              "__module": "arxiv",
+              "repr": "https://arxiv.org/abs/2105.02723v1"
+            },
+            {
+              "__type": "Link",
+              "__module": "arxiv",
+              "repr": "https://arxiv.org/pdf/2105.02723v1"
+            }
+          ],
+          "is_none": false
+        },
+        "pdf_url": {
+          "type": "str",
+          "sample_value": "https://arxiv.org/pdf/2105.02723v1",
+          "is_none": false
+        },
+        "primary_category": {
+          "type": "str",
+          "sample_value": "cs.CV",
+          "is_none": false
+        },
+        "published": {
+          "type": "datetime",
+          "sample_value": "2021-05-06 14:42:39+00:00",
+          "is_none": false
+        },
+        "summary": {
+          "type": "str",
+          "sample_value": "The strong performance of vision transformers on image classification and other vision tasks is often attributed to the design of their multi-head attention layers. However, the extent to which attention is responsible for this strong performance remains unclear. In this short report, we ask: is the attention layer even necessary? Specifically, we replace the attention layer in a vision transformer with a feed-forward layer applied over the patch dimension. The resulting architecture is simply a series of feed-forward layers applied over the patch and feature dimensions in an alternating fashion. In experiments on ImageNet, this architecture performs surprisingly well: a ViT/DeiT-base-sized model obtains 74.9\\% top-1 accuracy, compared to 77.9\\% and 79.9\\% for ViT and DeiT respectively. These results indicate that aspects of vision transformers other than attention, such as the patch embedding, may be more responsible for their strong performance than previously thought. We hope these results prompt the community to spend more time trying to understand why our current models are as effective as they are.",
+          "is_none": false
+        },
+        "title": {
+          "type": "str",
+          "sample_value": "Do You Even Need Attention? A Stack of Feed-Forward Layers Does Surprisingly Well on ImageNet",
+          "is_none": false
+        },
+        "updated": {
+          "type": "datetime",
+          "sample_value": "2021-05-06 14:42:39+00:00",
+          "is_none": false
+        }
+      },
+      "methods": {
+        "Author": {
+          "signature": "(name: 'str')"
+        },
+        "Link": {
+          "signature": "(href: 'str', title: 'str | None' = None, rel: 'str' = '', content_type: 'str | None' = None)"
+        },
+        "MissingFieldError": {
+          "signature": "(missing_field: 'str')"
+        },
+        "download_pdf": {
+          "signature": "(dirpath: 'str' = './', filename: 'str' = '', download_domain: 'str' = 'export.arxiv.org') -> 'str'"
+        },
+        "download_source": {
+          "signature": "(dirpath: 'str' = './', filename: 'str' = '', download_domain: 'str' = 'export.arxiv.org') -> 'str'"
+        },
+        "get_short_id": {
+          "signature": "() -> 'str'"
+        },
+        "source_url": {
+          "signature": "() -> 'str | None'"
+        }
+      }
+    }
+  },
+  "parameter_exploration": {
+    "test_cases": {
+      "search_by_title": {
+        "query": "title:\"attention is all you need\"",
+        "max_results": 2,
+        "total_returned": 2,
+        "first_result_available": true
+      },
+      "search_by_author": {
+        "query": "author:\"Vaswani\"",
+        "max_results": 2,
+        "total_returned": 2,
+        "first_result_available": true
+      },
+      "search_by_title_and_author": {
+        "query": "title:\"attention\" AND author:\"Vaswani\"",
+        "max_results": 2,
+        "total_returned": 2,
+        "first_result_available": true
+      },
+      "search_by_all_fields": {
+        "query": "machine learning",
+        "max_results": 2,
+        "total_returned": 2,
+        "first_result_available": true
+      },
+      "search_with_sort_by": {
+        "query": "neural networks",
+        "max_results": 2,
+        "total_returned": 2,
+        "first_result_available": true
+      }
+    }
+  }
+}

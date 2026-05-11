@@ -1,0 +1,16 @@
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://example.org/skg/> .
+
+ex:paper_invalid_uses a skg:ScholarlyWork ;
+    dcterms:title "Invalid uses target" ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    skg:hasAuthor ex:author1 ;
+    skg:uses ex:task_wrong_family .
+
+ex:author1 a skg:Person ;
+    schema:name "Alice" .
+
+ex:task_wrong_family a skg:Task .

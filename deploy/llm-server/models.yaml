@@ -1,0 +1,63 @@
+defaults:
+  # gpu_backend: nvidia | rocm
+  #   nvidia: uses vllm/vllm-openai:latest + nvidia runtime (default)
+  #   rocm:   uses vllm/vllm-openai-rocm:latest + AMD ROCm device mappings
+  gpu_backend: rocm
+  precision: bf16
+  gpu_memory_utilization: 0.90
+  max_model_len: 8192
+  gpu_count: 1
+  max_num_seqs: 16
+  max_num_batched_tokens: 4096
+  extra_args: []
+
+models:
+  # Dense 27B production model for high-quality extraction.
+  # BF16 ~62 GB VRAM. Disabled by default to fit 9B on single GPU.
+  # Enable when GPU capacity >80GB or for production runs.
+  - name: qwen3.6-27b
+    hf_model: Qwen/Qwen3.6-27B
+    enabled: true
+    precision: bf16
+    port: 8000
+    vram_estimate_gb: 62
+    max_model_len: 16384
+    gpu_memory_utilization: 0.90
+    gpu_count: 1
+    max_num_seqs: 8
+    max_num_batched_tokens: 4096
+    extra_args:
+      - "--reasoning-parser"
+      - "qwen3"
+      - "--structured-outputs-config.enable_in_reasoning"
+      - "true"
+      - "--trust-remote-code"
+      - "--enable-prefix-caching"
+      - "--kv-cache-dtype"
+      - "fp8"
+      - "--calculate-kv-scales"
+
+  # Compact dense model for Stage 5 extraction tasks.
+  # Dense 9B, bf16 ~21 GB VRAM, supports reasoning + structured outputs.
+  - name: qwen3.5-9b
+    hf_model: Qwen/Qwen3.5-9B
+    enabled: false
+    precision: bf16
+    port: 8002
+    vram_estimate_gb: 21
+    max_model_len: 16384
+    gpu_memory_utilization: 0.90
+    gpu_count: 1
+    max_num_seqs: 8
+    max_num_batched_tokens: 4096
+    extra_args:
+      - "--reasoning-parser"
+      - "qwen3"
+      - "--structured-outputs-config.enable_in_reasoning"
+      - "true"
+      - "--language-model-only"
+      - "--trust-remote-code"
+      - "--enable-prefix-caching"
+      - "--kv-cache-dtype"
+      - "fp8"
+      - "--calculate-kv-scales"

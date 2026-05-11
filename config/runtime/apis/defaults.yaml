@@ -1,0 +1,21 @@
+enabled: true
+transport: requests
+timeouts:
+  connect_seconds: 2.0
+  read_seconds: 20.0
+  total_seconds: 30.0
+retry:
+  max_retries: 2
+  initial_delay_seconds: 0.2
+  backoff_factor: 2.0
+  max_delay_seconds: 5.0
+  retry_on_status_codes:
+    - 429
+    - 503
+rate_limit:
+  mode: token_bucket
+  requests_per_minute: 120
+  delay_seconds: 0.0
+  burst: 10
+concurrency:
+  max_inflight: 4

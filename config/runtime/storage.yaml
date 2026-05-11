@@ -1,0 +1,10 @@
+backend: local
+local:
+  root_dir: data/02_interim/object_storage
+gdrive:
+  oauth_client_secret_path: null
+  oauth_client_secret_env: SKG_GDRIVE_OAUTH_CLIENT_SECRET_PATH
+  folder_id: null
+  folder_id_env: SKG_GDRIVE_FOLDER_ID
+  token_path: data/.tokens/gdrive_oauth_token.json
+  allow_interactive_auth: true

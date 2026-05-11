@@ -1,0 +1,16 @@
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://example.org/skg/> .
+
+ex:paper_invalid_relation a skg:ScholarlyWork ;
+    dcterms:title "Bad relation shape" ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    skg:hasAuthor ex:author1 ;
+    skg:addresses ex:model_wrong_type .
+
+ex:author1 a skg:Person ;
+    schema:name "Alice" .
+
+ex:model_wrong_type a skg:Model .

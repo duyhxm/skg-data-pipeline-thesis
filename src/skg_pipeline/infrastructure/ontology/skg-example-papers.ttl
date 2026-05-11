@@ -1,0 +1,273 @@
+#################################################################
+#
+#    Scholarly Knowledge Graph Ontology (SKG)
+#    Example RDF-Star Graph with Paper Instances
+#    Version: 6.0.0
+#    Date: 2026-05-01
+#
+#    Purpose:
+#    - Demonstrate v6 paper representation patterns in Turtle parse-safe form.
+#    - Show identifier edge annotation with scheme nodes.
+#    - Show topic edge annotation with source system and confidence.
+#    - Exemplify paper contributions, citations, and authorship.
+#    - Serve as reference for RDF export pipeline implementation.
+#
+#    Note:
+#    - This file demonstrates ontology usage patterns.
+#    - It is not production seed data; it uses illustrative IRIs and values.
+#    - All IRIs and identifiers are fictional for demonstration only.
+#
+#################################################################
+
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix skg-neurips: <https://duyhxm.github.io/skg-ontology/neurips#> .
+@prefix skgr: <https://duyhxm.github.io/skg-ontology/resource/core/> .
+@prefix skgr-neurips: <https://duyhxm.github.io/skg-ontology/resource/neurips/> .
+@prefix ex: <https://example.org/papers/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+#################################################################
+# 0) Ontology and Import Declaration
+#################################################################
+
+<https://duyhxm.github.io/skg-ontology/resource/example/papers> a owl:Ontology ;
+    owl:imports <https://duyhxm.github.io/skg-ontology/core> ;
+    owl:imports <https://duyhxm.github.io/skg-ontology/neurips> ;
+    owl:imports <https://duyhxm.github.io/skg-ontology/resource/neurips/seed> ;
+    owl:versionIRI <https://duyhxm.github.io/skg-ontology/resource/example/papers/6.0.0> ;
+    owl:versionInfo "6.0.0" ;
+    dcterms:title "SKG Example Papers"@en ;
+    dcterms:description "Demonstration of RDF-Star patterns and paper representation using SKG ontologies."@en ;
+    dcterms:issued "2026-05-01"^^xsd:date ;
+    rdfs:comment "For reference and pipeline validation only. Not production data."@en .
+
+#################################################################
+# 1) Paper 1: Attention Is All You Need (illustrative, fictional identifiers)
+#################################################################
+
+ex:paper_attention_001 a skg:ScholarlyWork ;
+    dcterms:title "Attention Is All You Need"^^xsd:string ;
+    dcterms:abstract "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely."^^xsd:string ;
+    dcterms:issued "2017"^^xsd:gYear ;
+    skg:hasIdentifier skgr:arxivScheme ;
+    skg:hasIdentifier skgr:doiScheme ;
+    skg:hasCanonicalIdentifier skgr:doiScheme ;
+    skg:hasAuthor ex:author_vaswani ;
+    skg:hasAuthor ex:author_shazeer ;
+    skg:hasAuthor ex:author_parmar ;
+    skg:publishedIn ex:neurips_2017 ;
+    skg:proposes ex:transformer_architecture ;
+    skg:proposes ex:multihead_attention_method ;
+    skg:addresses ex:task_sequence_to_sequence ;
+    skg-neurips:hasNeuripsTrack skgr-neurips:trackMain ;
+    skg-neurips:hasNeuripsPresentationType skgr-neurips:presentationOral ;
+    schema:url "https://papers.nips.cc/paper/2017/hash/3f5ee243-7b1a-4a8d-a6e4-6e3ca0c4f57f-Abstract.html"^^xsd:anyURI ;
+    schema:contentUrl "https://papers.nips.cc/paper/2017/file/3f5ee243-7b1a-4a8d-a6e4-6e3ca0c4f57f-Paper.pdf"^^xsd:anyURI .
+
+# RDF-star quoted-triple examples are intentionally omitted in this file so Turtle parsing
+# works with rdflib environments that do not include Turtle-star plugins.
+
+#################################################################
+# 2) Paper 2: BERT (illustrative, fictional identifiers)
+#################################################################
+
+ex:paper_bert_001 a skg:ScholarlyWork ;
+    dcterms:title "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"^^xsd:string ;
+    dcterms:abstract "We introduce BERT, a new pre-training approach for natural language understanding which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models, BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers."^^xsd:string ;
+    dcterms:issued "2019"^^xsd:gYear ;
+    skg:hasIdentifier skgr:arxivScheme ;
+    skg:hasIdentifier skgr:openReviewScheme ;
+    skg:hasCanonicalIdentifier skgr:arxivScheme ;
+    skg:hasAuthor ex:author_devlin ;
+    skg:hasAuthor ex:author_chang ;
+    skg:hasAuthor ex:author_lee ;
+    skg:publishedIn ex:neurips_2019 ;
+    skg:cites ex:paper_attention_001 ;
+    skg:proposes ex:bert_model ;
+    skg:uses ex:transformer_architecture ;
+    skg:addresses ex:task_named_entity_recognition ;
+    skg:addresses ex:task_sentiment_analysis ;
+    skg-neurips:hasNeuripsTrack skgr-neurips:trackMain ;
+    skg-neurips:hasNeuripsPresentationType skgr-neurips:presentationPoster ;
+    schema:url "https://papers.nips.cc/paper/2019/hash/c6b6c8f7c8e5c2a7d3b9e4f5a6b7c8d9-Abstract.html"^^xsd:anyURI ;
+    schema:contentUrl "https://papers.nips.cc/paper/2019/file/c6b6c8f7c8e5c2a7d3b9e4f5a6b7c8d9-Paper.pdf"^^xsd:anyURI .
+
+# RDF-star quoted-triple examples are intentionally omitted in this file so Turtle parsing
+# works with rdflib environments that do not include Turtle-star plugins.
+
+#################################################################
+# 3) Authors (People)
+#################################################################
+
+ex:author_vaswani a skg:Person ;
+    schema:name "Ashish Vaswani"^^xsd:string .
+
+ex:author_shazeer a skg:Person ;
+    schema:name "Noam Shazeer"^^xsd:string .
+
+ex:author_parmar a skg:Person ;
+    schema:name "Niki Parmar"^^xsd:string .
+
+ex:author_devlin a skg:Person ;
+    schema:name "Jacob Devlin"^^xsd:string .
+
+ex:author_chang a skg:Person ;
+    schema:name "Ming-Wei Chang"^^xsd:string .
+
+ex:author_lee a skg:Person ;
+    schema:name "Kenton Lee"^^xsd:string .
+
+#################################################################
+# 4) Organizations
+#################################################################
+
+ex:org_google a skg:Organization ;
+    schema:name "Google AI"^^xsd:string ;
+    skg:organizationType "company" ;
+    schema:addressCountry "United States" .
+
+#################################################################
+# 5) Publication Venues
+#################################################################
+
+ex:neurips_2017 a skg:Conference ;
+    rdfs:label "NeurIPS 2017"@en ;
+    schema:name "31st Conference on Neural Information Processing Systems" .
+
+ex:neurips_2019 a skg:Conference ;
+    rdfs:label "NeurIPS 2019"@en ;
+    schema:name "33rd Conference on Neural Information Processing Systems" .
+
+#################################################################
+# 6) ML Entities: Architectures
+#################################################################
+
+ex:transformer_architecture a skg:Architecture ;
+    rdfs:label "Transformer"@en ;
+    rdfs:comment "Sequence-to-sequence architecture based entirely on attention mechanisms, without recurrence or convolution."@en ;
+    skg:incorporates ex:multihead_attention_method ;
+    skg:incorporates ex:positional_encoding_method .
+
+#################################################################
+# 7) ML Entities: Methods
+#################################################################
+
+ex:multihead_attention_method a skg:ModelDesignAndTrainingMethod ;
+    rdfs:label "Multi-head Attention"@en ;
+    rdfs:comment "Attention mechanism that runs attention in parallel, allowing the model to attend to information from different representation subspaces."@en .
+
+ex:positional_encoding_method a skg:ModelDesignAndTrainingMethod ;
+    rdfs:label "Positional Encoding"@en ;
+    rdfs:comment "Method to inject sequence order information into the transformer architecture."@en .
+
+#################################################################
+# 8) ML Entities: Models
+#################################################################
+
+ex:bert_model a skg:Model ;
+    rdfs:label "BERT"@en ;
+    rdfs:comment "Bidirectional Encoder Representations from Transformers. A pre-trained language model."@en ;
+    skg:isInstanceOf ex:transformer_architecture ;
+    skg:solves ex:task_named_entity_recognition ;
+    skg:applies ex:multihead_attention_method .
+
+#################################################################
+# 9) ML Entities: Tasks
+#################################################################
+
+ex:task_sequence_to_sequence a skg:Task ;
+    rdfs:label "Sequence-to-Sequence Translation"@en ;
+    rdfs:comment "Machine translation and other sequence modeling tasks."@en .
+
+ex:task_named_entity_recognition a skg:Task ;
+    rdfs:label "Named Entity Recognition"@en ;
+    rdfs:comment "Identify and classify named entities in text."@en .
+
+ex:task_sentiment_analysis a skg:Task ;
+    rdfs:label "Sentiment Analysis"@en ;
+    rdfs:comment "Classify sentiment polarity in text."@en .
+
+#################################################################
+# 10) Topic Instances (Seed Topic Nodes)
+#################################################################
+
+# ArXiv Topics (macro-level)
+skgr:arxiv_cs_LG a skg:SourceTopic ;
+    rdfs:label "Computer Science: Machine Learning (cs.LG)"@en ;
+    skos:definition "Theory and implementation of machine learning algorithms."@en ;
+    skos:inScheme skgr:arxivTopicSource .
+
+skgr:arxiv_cs_CL a skg:SourceTopic ;
+    rdfs:label "Computer Science: Computation and Language (cs.CL)"@en ;
+    skos:definition "Natural language processing."@en ;
+    skos:inScheme skgr:arxivTopicSource .
+
+# CSO Topics (micro-level)
+skgr:cso_neural_networks a skg:SourceTopic ;
+    rdfs:label "Neural Networks"@en ;
+    skos:definition "Artificial neural networks and their applications."@en ;
+    skos:inScheme skgr:csoTopicSource .
+
+skgr:cso_deep_learning a skg:SourceTopic ;
+    rdfs:label "Deep Learning"@en ;
+    skos:definition "Deep neural network architectures and training methods."@en ;
+    skos:inScheme skgr:csoTopicSource .
+
+skgr:cso_natural_language_processing a skg:SourceTopic ;
+    rdfs:label "Natural Language Processing"@en ;
+    skos:definition "Computational methods for processing and understanding natural language."@en ;
+    skos:inScheme skgr:csoTopicSource .
+
+skgr:cso_transformer_models a skg:SourceTopic ;
+    rdfs:label "Transformer Models"@en ;
+    skos:definition "Transformer architecture and its variants for NLP and vision tasks."@en ;
+    skos:inScheme skgr:csoTopicSource .
+
+#################################################################
+# 11) Key Observations for Implementation
+#################################################################
+
+# 1. IDENTIFIER EDGE PATTERN (RDF-star conceptual pattern):
+#    - Each work connects to multiple IdentifierScheme nodes via skg:hasIdentifier
+#    - ONE canonical identifier is marked via skg:hasCanonicalIdentifier
+#    - Identifier VALUES are attached as annotations on the quoted hasIdentifier edge
+#    - This allows flexible multi-scheme linking without overloading the work node
+#
+# 2. TOPIC EDGE PATTERN (RDF-star conceptual pattern):
+#    - Work connects to SourceTopic nodes (which belong to a TopicSource scheme)
+#    - Topic assignments are ONLY meaningful when annotated with:
+#      * skg:sourceSystem (which system produced this classification)
+#      * skg:confidenceScore (normalized 0.0-1.0)
+#    - ArXiv topics (macro) and CSO topics (micro) are distinguished by their scheme
+#
+# 3. AUTHORSHIP AND TEMPORAL AFFILIATIONS (RDF-star conceptual pattern):
+#    - Each author is a separate skg:Person node (without direct affiliatedWith)
+#    - Affiliations are captured as RDF-star annotations on quoted hasAuthor edges
+#    - Pattern: << paper skg:hasAuthor author >> skg:affiliatedWith org .
+#    - Publication year must come from dcterms:issued on the work node (xsd:gYear), not from affiliation edge annotations.
+#    - This allows:
+#      * Multiple affiliations per author per paper (same author, different orgs)
+#      * Same author across different papers with different affiliations
+#      * Temporal tracking of author affiliations at publication time
+#    - Use Person (not Organization) as authoring agent unless group authorship is explicit
+#
+# 4. CONTRIBUTIONS:
+#    - skg:proposes: paper introduces new entities (model, architecture, method)
+#    - skg:uses: paper applies existing entities
+#    - skg:addresses: paper targets one or more task areas
+#    - skg:cites: paper cites other papers
+#
+# 5. ML ENTITY GRAPH:
+#    - Architecture (skg:incorporates) -> Method(s)
+#    - Model (skg:isInstanceOf) -> Architecture
+#    - Model (skg:applies) -> Method(s)
+#    - Model (skg:solves) -> Task
+#
+# Implementation note: This file uses fictional identifiers and org names.
+# Production data should use canonical IRIs from master data sources (arXiv, OpenReview, ROR, etc.)

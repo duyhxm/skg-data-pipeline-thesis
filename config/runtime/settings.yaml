@@ -1,0 +1,16 @@
+environment: development
+timezone: UTC
+log_level: INFO
+log_format: json
+log_destination: stdout
+log_include_traceback: true
+log_redacted_fields:
+  - password
+  - secret
+  - token
+  - api_key
+  - access_token
+  - refresh_token
+  - authorization
+  - client_secret
+pipeline_run_namespace: neurips

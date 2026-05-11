@@ -1,0 +1,961 @@
+{
+  "id": "cLga8GStdk",
+  "forum": "cLga8GStdk",
+  "content": {
+    "title": {
+      "value": "LINGOLY: A Benchmark of Olympiad-Level Linguistic Reasoning Puzzles in Low Resource and Extinct Languages"
+    },
+    "authors": {
+      "value": [
+        "Andrew Michael Bean",
+        "Simeon Hellsten",
+        "Harry Mayne",
+        "Jabez Magomere",
+        "Ethan A Chi",
+        "Ryan Andrew Chi",
+        "Scott A. Hale",
+        "Hannah Rose Kirk"
+      ]
+    },
+    "authorids": {
+      "value": [
+        "~Andrew_Michael_Bean1",
+        "~Simeon_Hellsten1",
+        "~Harry_Mayne1",
+        "~Jabez_Magomere1",
+        "~Ethan_A_Chi1",
+        "~Ryan_Andrew_Chi1",
+        "~Scott_A._Hale1",
+        "~Hannah_Rose_Kirk1"
+      ]
+    },
+    "keywords": {
+      "value": [
+        "reasoning",
+        "language models",
+        "benchmark",
+        "linguistics"
+      ]
+    },
+    "TLDR": {
+      "value": "We introduce a difficult reasoning benchmark for language models based on linguistic olympiad problems."
+    },
+    "abstract": {
+      "value": "In this paper, we present the LingOly benchmark, a novel benchmark for advanced reasoning abilities in large language models. Using challenging Linguistic Olympiad puzzles, we evaluate (i) capabilities for in-context identification and generalisation of linguistic patterns in very low-resource or extinct languages, and (ii) abilities to follow complex task instructions. The LingOly benchmark covers more than 90 mostly low-resource languages, minimising issues of data contamination, and contains 1,133 problems across 6 formats and 5 levels of human difficulty. We assess performance with both direct accuracy and comparison to a no-context baseline to penalise memorisation. Scores from 11 state-of-the-art LLMs demonstrate the benchmark to be challenging, and models perform poorly on the higher difficulty problems. On harder problems, even the top model only achieved 38.7% accuracy, a 24.7% improvement over the no-context baseline. Large closed models typically outperform open models, and in general, the higher resource the language, the better the scores. These results indicate, in absence of memorisation, true multi-step out-of-domain reasoning remains a challenge for current language models."
+    },
+    "supplementary_material": {
+      "value": "/attachment/c0ef9c8d638fbff03d3b493e3a18bd2a3e0c5297.pdf"
+    },
+    "venue": {
+      "value": "NeurIPS 2024 Track Datasets and Benchmarks Oral"
+    },
+    "venueid": {
+      "value": "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track"
+    },
+    "pdf": {
+      "value": "/pdf/fd0fa185e8ba58deb9d9724f5d3e3202dfe21875.pdf"
+    },
+    "_bibtex": {
+      "value": "@inproceedings{\nbean2024lingoly,\ntitle={{LINGOLY}: A Benchmark of Olympiad-Level Linguistic Reasoning Puzzles in Low Resource and Extinct Languages},\nauthor={Andrew Michael Bean and Simeon Hellsten and Harry Mayne and Jabez Magomere and Ethan A Chi and Ryan Andrew Chi and Scott A. Hale and Hannah Rose Kirk},\nbooktitle={The Thirty-eight Conference on Neural Information Processing Systems Datasets and Benchmarks Track},\nyear={2024},\nurl={https://openreview.net/forum?id=cLga8GStdk}\n}"
+    },
+    "paperhash": {
+      "value": "bean|lingoly_a_benchmark_of_olympiadlevel_linguistic_reasoning_puzzles_in_low_resource_and_extinct_languages"
+    }
+  },
+  "invitations": [
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Submission",
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Post_Submission",
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Supplementary_Material",
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit",
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Camera_Ready_Revision"
+  ],
+  "cdate": 1717064282319,
+  "pdate": 1727347177765,
+  "odate": 1731500249025,
+  "mdate": 1731500249038,
+  "signatures": [
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+  ],
+  "writers": [
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+  ],
+  "readers": [
+    "everyone"
+  ],
+  "license": "CC BY-NC 4.0",
+  "_forum_notes": [
+    {
+      "id": "1UWN6aNDtC",
+      "forum": "cLga8GStdk",
+      "replyto": "cLga8GStdk",
+      "content": {
+        "title": {
+          "value": "Paper Decision"
+        },
+        "decision": {
+          "value": "Accept (Oral)"
+        },
+        "comment": {
+          "value": "This paper contributes the LINGOLY benchmark for evaluating reasoning in LLMs. The benchmark is composed of puzzles from the United Kingdom Linguistics Olympiad (UKLO), which are designed to be solvable with no prior knowledge of the language(s) being tested and are often low-resource languages. Because of this, LINGOLY is from data contaminator and memorization to a high degree.\n\nAll reviewers agree this benchmark is executed exceptionally well in terms of addressing data contamination issues as well as offering a diverse set of problems for evaluating reasoning in LLMs. The paper is well executed too, with detailed description of data being clearly presented, including how the data was filtered. The experimental design is solid, covering a representative set of LLMs and interesting analysis is carried out (eg. in terms of the no-context baselines.\n\nThe main concerns are that the benchmark performance is evaluated in terms of exact string matching, and that the benchmark results are not compared to existing benchmarks (eg. in terms of a correlation analysis). Another concern is that some of the weaker LLMs might struggle with the multi-lingual format, especially in terms of tokenization. The author's responses addresses (and where not possible discusses) these raised concerns adequately, and several reviewers have increased their scores in response. \n\nAside from the above, because of the work that went into creating this benchmark and making it publicly available, and because of the general utility it provides for evaluating reasoning in LLMs, I recommend that this paper receives an oral presentation to raise further awareness."
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Decision",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1727345846976,
+      "mdate": 1731501109806,
+      "nonreaders": [],
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Program_Chairs"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Program_Chairs"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gdHZwWySJC",
+      "forum": "cLga8GStdk",
+      "replyto": "DPKbPtWacA",
+      "content": {
+        "comment": {
+          "value": "Thanks for the authors' response. My score remains the same and I strongly recommend acceptance."
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Official_Comment",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1725047131159,
+      "mdate": 1731501606365,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_vFZb"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_vFZb"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "C1grZGrn6Y",
+      "forum": "cLga8GStdk",
+      "replyto": "aTkPqm4BtW",
+      "content": {
+        "comment": {
+          "value": "Thanks to authors for providing a detailed and thorough feedback. I think work is exceptional as both a dataset and a benchmark in multilingual and reasoning.\n\nI personally believe this work deserves an award and recognition."
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Official_Comment",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1724927518830,
+      "mdate": 1731501606389,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_CkJb"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_CkJb"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "aTkPqm4BtW",
+      "forum": "cLga8GStdk",
+      "replyto": "6t90C3wCMe",
+      "content": {
+        "rebuttal": {
+          "value": "Thank you so much for increasing your score! Your feedback was genuinely very helpful and will improve the final version of this paper!"
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Rebuttal",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1724926165680,
+      "mdate": 1731501192946,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "6t90C3wCMe",
+      "forum": "cLga8GStdk",
+      "replyto": "uPg1oyi8Xa",
+      "content": {
+        "rebuttal": {
+          "value": "Thanks for these thoughts, and sorry for the last minute response. We’ve done a lot more manual digging into these points to make sure that our answers will make sense:\n\n---\n\n## **Metrics**\nWe had discussed internally using chrF and other character-based metrics, but decided against it because finding the correct answers is usually a matter of putting a word given in the examples into a different tense/plurality/etc., where only a small portion of the word needs to be changed from what is shown. (And we did find that models often copy from the context when they answer incorrectly; L229)\n\nTo check whether this made sense, we have now performed a more detailed inspection to see what difference it would make if we were to switch to chrF:\n\nAt the headline level, the ordering of the models is identical to exact matching, but obviously the scores are higher since partial credit is awarded. There is some re-ordering in the Delta_NC scores. The other findings, relationship to question difficulty and to language resourced-ness, both hold up with chrF. \n\nWe manually inspected the five responses for each model which had the highest chrF score without being exactly correct. Most examples came from missing the key idea of the problem, with examples below. About 40% of the examples did seem like good candidates for partial credit.\n\n**Examples:**\n\n- A table of translations in different tenses asks to fill in missing blanks. The model provides the example which appears to one side of the blank, which is closely related but in the wrong form.\n\n- A question asks to translate literally and indicate whether the translation is grammatical, in a language where subject-verb-object ordering is determined by the “size” of the nouns. The translations are correct, but the grammaticality is not.\n\n- A question is about word order (e.g. “Yodaspeak” from Star Wars). English word order is used, which means the words are copied correctly from the prompt but the problem is not solved. This is more common in weaker models. chrF++ would help with this, but partial credit is too much here.\n\nchrF appears better than BLEU/ROUGE, but does award a lot of credit for answers which miss the key idea. In the examples, it loses some of the linguistic meaning of the problems, which we want to preserve. As such, on net we are inclined to keep exact match scores with a clear discussion of the limitations.\n\n**Action:**\nWe will replace the results for ROUGE with chrF in the Appendix, and include character-level metrics in the discussion of metrics in the main body.\n\n---\n\n## **Human Scores**\n\nYour suggestions make a lot of sense to us, but we don’t have the data we would want to create them well. Unfortunately, we only have high level aggregates, which we describe below.\n\n**What we have:**\n- For each puzzle sheet, the mean score in each level at which it was offered, typically only one level.\n- For each level and year (since 2016, excluding Round 2), the thresholds for Gold, Silver and Bronze awards in aggregate across all puzzle sheets at that level. (An exam consists of several puzzle sheets to be completed in a single time period, and medals are awarded on the aggregate.) \n\n**Problems:**\n- *Mean scores include a wide range of skills levels.* We mention age because even at the Advanced level, there are 13 year olds being averaged with 18 year olds, likely indicating a range of skill levels which we cannot directly observe. The medal thresholds are much higher than the means.\n- *Problems aren’t all worth the same number of points.* While we award one point per question, the official scoring has weights for different parts of the problems.\n- *Only the Advanced and Round 2 have standard conditions.* Because the other rounds are meant as outreach to schools, teachers are allowed to change the test conditions substantially (e.g. allowing more time, working in groups).\n- *We don’t include all puzzle sheets.* Since we exclude puzzles for reasons of permission/modality, the aggregate medal thresholds are not directly applicable. We don’t know how well the top 5% (Gold) scored on each individual puzzle sheet. Our exclusion criteria may be biased in terms of human difficulty if, for example, the authors who shared their problems with us write more challenging problems.\n\n**Best Approximation:**\nWe could report a “human standard” based on only the Advanced problems. We would construct this as a weighted average of the medal thresholds for each year, weighted by the number of problems we used from that year.\n\nUsing this approximation, the Bronze/Silver/Gold thresholds are about 44/56/69% respectively. Using the headline scores, Claude nearly reaches the Bronze, but does not, and all other models are worse. The Delta_NC scores are all less than 31%.\n\nUsing a similar method, the weighted mean score for the specific puzzle sheets we included at the Advanced level is 45%, indicating that our subset of puzzle sheets is easier than the overall UKLO corpus.\n\nOne of our authors regularly scores the UKLO, and **manually scored the model responses for the Advanced and Round 2 puzzles** from 2021-2022, where we included most of the puzzle sheets. We found that the rankings of the models was similar to exact match (a few previously close models change places, such as Gemini passing GPT-4), and the standard of performance is below the bronze threshold. This is especially true when excluding the problems which the models do well on under the no context condition, similar to the Delta_NC score.\n\nOn net, we think the approximate human medal thresholds are worth showing, since they compare reasonably well to an actual manual scoring. However, because of the many caveats, we are hesitant to include them in the main results of the paper, and will make this comparison in an Appendix.\n\n**Action:** We’ll include this approximation and analysis in the Appendices."
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Rebuttal",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1724923495690,
+      "mdate": 1731501193096,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "XXrrCvdZ73",
+      "forum": "cLga8GStdk",
+      "replyto": "KGbqMm2wCp",
+      "content": {
+        "title": {
+          "value": "confirming response"
+        },
+        "comment": {
+          "value": "Thank you. I have read your response."
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Official_Comment",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1724813145990,
+      "mdate": 1731501606385,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_3gU2"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_3gU2"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "2lAPJUjDvr",
+      "forum": "cLga8GStdk",
+      "replyto": "9nvqc8631X",
+      "content": {
+        "title": {
+          "value": "[urgent] AC requesting reviewer to comment"
+        },
+        "comment": {
+          "value": "Dear Reviewer,\n\nThe author-reviewer discussion period is ending imminently. Please respond to the authors’ rebuttal ASAP and confirm that you have read their response.\n\nThank you,\nAC"
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Official_Comment",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1724803238798,
+      "mdate": 1731501606482,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Area_Chair_jyp3"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Area_Chair_jyp3"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "vmN5cOE2B8",
+      "forum": "cLga8GStdk",
+      "replyto": "1Uhb9tfQYo",
+      "content": {
+        "title": {
+          "value": "[urgent] AC requesting reviewer to comment"
+        },
+        "comment": {
+          "value": "Dear Reviewer,\n\nThe author-reviewer discussion period is ending imminently. Please respond to the authors’ rebuttal ASAP and confirm that you have read their response.\n\nThank you,\nAC"
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Official_Comment",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1724803205256,
+      "mdate": 1731501606258,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Area_Chair_jyp3"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Area_Chair_jyp3"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "uPg1oyi8Xa",
+      "forum": "cLga8GStdk",
+      "replyto": "0GMoZhIJ5z",
+      "content": {
+        "comment": {
+          "value": "Thank you authors for the response, and I apologize for the late reply.\n\n > We have the mean human scores on each test, but chose not to include them. Since the human test takers range widely in age and ability, and our exact match scoring is less forgiving than the complex rubrics used for humans, we felt that a direct comparison could be misleading (not comparing like for like).\n\n> It would be feasible for us to include these scores and run some correlation analysis. We would be happy to hear your thoughts on whether or how this would be a useful inclusion in some form to improve interpretability.\n\nThis is very interesting, I believe this is a worthwhile discussion especially in relation to the potential metrics that can be used as an alternative to exact match. I wonder character n-gram based metrics like chrF/chrF++ or character-level edit distance can be a more suitable metric given the short answer nature in LINGOLY.\n\nIn relation to the interpretability, I previously thought that the human-level performance would be a kind of upper bound / strong baseline for the corresponding task. In my opinion, in case there is a huge variability across human-level performance, I would recommend either:\n1. To define baselines from different group o human performance based on certain demographic variables such as age and ability (although I am not sure if age is a relevant aspect in this case).\n2. To define baselines based on the grade distributions of the gold, silver, bronze of UKLO. It will be very interesting to know how good/bad these LLMs are in comparison to the actual olympiad score."
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Official_Comment",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1724223677458,
+      "mdate": 1731501606351,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_CkJb"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_CkJb"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "oWzGqsW6Eh",
+      "forum": "cLga8GStdk",
+      "replyto": "itlM4FcjUP",
+      "content": {
+        "rebuttal": {
+          "value": "Thank you very much - we have just gotten it released on the Eleuther Harness, and are also happy to field questions if you want to run it another way from the repo/dataset."
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Rebuttal",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1723837213814,
+      "mdate": 1731501193306,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "itlM4FcjUP",
+      "forum": "cLga8GStdk",
+      "replyto": "Rm5zl4BgXm",
+      "content": {
+        "comment": {
+          "value": "Thank you and I am convinced: raised the score accordingly. Good luck to the authors and I would personally be interested in trying out this dataset in the future."
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Official_Comment",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1723834788212,
+      "mdate": 1731501606360,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_zdF1"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_zdF1"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "qT4V1d5KAb",
+      "forum": "cLga8GStdk",
+      "replyto": "cLga8GStdk",
+      "content": {
+        "rebuttal": {
+          "value": "### **LingOly is now available on Eleuther's LM Harness!**\n\nWe mentioned in a few of the rebuttals that we had nearly finished integration with the LM harness to facilitate wider use of this benchmark. As of yesterday, the benchmark is now available as a task that can run both headline metrics in a single command for any model that the harness supports: `lm-eval --model XX  --model_args YY  --tasks lingoly`\n\nThank you to everyone for the positive reviews, and we hope you'll try out the benchmark yourself!"
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Rebuttal",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1723800843832,
+      "mdate": 1731501193491,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "Rm5zl4BgXm",
+      "forum": "cLga8GStdk",
+      "replyto": "XgWj5f3b4X",
+      "content": {
+        "rebuttal": {
+          "value": "Thank you for your quick response.\n\n---\n\n### **Tokenization**\nTo clarify, we do explicitly call out the instruction following difficulties experienced by smaller models (L248), which include Gemma. However, we do not find reason to believe that tokenization is the cause of these issues.\n\nIn the first instance, the instructions are stated in English. Both English and non-English words are provided as the objects of study, but a task such as “Translate these (Yawalapiti) words into English” does not rely on tokenizing Yawalapiti to read the instructions. (See Fig. 1)\n\nManual inspection also does not reveal any obvious issues with tokenization, but since this is difficult to spot visually we have now also conducted the following additional analysis:\n\n- For each model, we calculated the length of each prompt in tokens, and divided this by the length of the prompt in words, to produce a tokenization efficiency score per prompt. \n\n\n- For each model, we fit a regression between the answer accuracy and token efficiency on a per-language basis (i.e. one point per language). We fit regressions using both the exact match and delta NC scores, and with and without the inclusion of languages where the model scored zero.\n\nWe found that GPT-4o had the highest efficiency, averaging 1.79 words per token, and Llama 2 70B/Mixtral 8x7B had the lowest at 2.16. Gemma 7B uses a tokenizer subsetted from Gemini, which does have explicit multilingual training, though not to the degree of Aya. Gemma and Gemini both have tokenization efficiencies of 1.90. As such, differences between Gemma and Gemini are likely not caused by differences in the tokenization. These average efficiencies are all low for low-resource languages, indicative of the presence of English instructions.\n\nWe found no statistically significant (p<0.05) relationship between tokenization efficiency and accuracy for any model/metric combination except for Llama 2 70B, which did show a slightly negative relationship in ¾ cases. (This would also disappear if we applied a Bonferroni correction to the p-values).  However, lower-resource languages are more commonly used in harder difficulty questions, and all models showed worse performance on harder questions (L197, 243), so this is not conclusive evidence that tokenization was a limiting factor even just for Llama 2 70B. On the whole, with these additional experiments, we do not see reason to believe that tokenization differences are causing the patterns in performance.\n\n**Action:** We will add this analysis on tokenization to the appendix for the camera-ready version.\n\n---\n\n### **Chain of Thought**\n\nWe conducted limited experiments to examine the impact of including chain of thought. We ran the first ten sets of questions from the benchmark with GPT-4o, asking the model to “Think step by step about your answer for each part of the question.” (GPT-4o was the second best performing model, but Claude Opus costs 5x more per token.) In manual scoring of the 54 question parts, we found the following:\n\nChanged to correct answers:  4 (7%)\nChanged to incorrect answers:  2 (4%)\nChanged but still incorrect answers: 34 (65%)\nUnchanged incorrect answers: 4 (4%)\nUnchanged correct answers: 12 (22%)\n\nOverall, this quantitative picture suggests limited evidence that COT improves performance. However, we also now discuss qualitative observations of the changed answers (which also suggest COT is not assisting the model substantially).\n\nOf the newly correct answers, one was in Dutch and likely required minimal reasoning, one was a match-up where the new answers guessed the same letters repeatedly and improved the score. The other question with two improvements was in matching numbers in text to their digits, where all of the numbers were perfect cubes. Here, one improvement was pattern matching because 8^3 happened to be the answer to part 8, but came at the cost of a correct answer in the previous part because the answer to part 5 was not 5^3, but 7^3, which had been correct before. The only clear improvement was in recognizing that 1^3 should match with a single-digit word, which is still a 50/50 guess.\n\nReading the justifications of the model on the translations, there are consistently false assertions about the correspondences of words, such as assuming that word order is the same in other languages as in English and matching from there, or translating the same prefix in different ways for different responses.\n\nBased on this preliminary examination, we do not see compelling reasons to expect that using chain of thought would have a meaningful impact on the overall results. Given that this paper is establishing an initial baseline for a new benchmark, we believe that clarity and reproducibility are more important than searching for the most optimal approach.\n\n**Action:** We will add this quantitative and qualitative analysis to the appendix for camera ready. \n\n---\n\n**Seeing as we have addressed the majority of your concerns, we would ask that you consider increasing your rating to reflect any issues which we have now satisfactorily explained.** Thank you again."
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Rebuttal",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1723800482203,
+      "mdate": 1731501193688,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "XgWj5f3b4X",
+      "forum": "cLga8GStdk",
+      "replyto": "zBMh7WNbP4",
+      "content": {
+        "comment": {
+          "value": "I would like to thank the authors for their response.\n\nJust to confirm for the tokenization/generation quality part: weaker and not explicitly super multilingual LLMs such as Gemma 7B (presented in Table 1) does not face great tokenization/text generation/instruction following issue on low-resource languages such as Yawalapiti (line 151)? The author response only discussed GPT-4, GPT-4o, Command R+ as to this point, while I would like to know whether the weaker models evaluated in the paper could adequately generate text and/or follow instructions on the lowest resource languages.\n\nAgain on CoT: this is a \"reasoning puzzles\" benchmark, as indicated by the title. I understand that CoT is \"expensive\", but does it really make sense that LLMs are \"reasoning\" without CoT/any intermediate steps and are only allowed to answer in very few words? I understand that other researchers could certainly run the eval with CoT, but without CoT the experiment/evaluation part of this submission is potentially weakened."
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Official_Comment",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1723664854847,
+      "mdate": 1731501606741,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_zdF1"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_zdF1"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "zBMh7WNbP4",
+      "forum": "cLga8GStdk",
+      "replyto": "cUBJVkvSoH",
+      "content": {
+        "rebuttal": {
+          "value": "Thank you very much for your feedback! Your comments are clearly thoughtful, and we’ll explain our thinking in each case.\n\n---\n### **Memorisation and Contamination**\n\nWe make a distinction between memorisation and contamination, where a language model may be able to perform an unseen reasoning task because it has seen a sufficiently similar task in the past even though the task itself was not leaked. For example, one of the easiest tasks involves matching numbers 1-10 in different European languages to their respective language, which is probably memorized but not leaked. There is evidence that this happens with other tasks (McCoy et al. 2023), and it is hard to know exactly which tasks (e.g. “Draw a zebra using TikZ”). We use the ΔNC metric to check whether this is happening. We do also take precautions around contamination, such as using canary strings in the dataset and anywhere we use actual examples from the tasks and encrypting the GitHub files to prevent scraping.\n\n\n**Action:** With the additional space in the camera ready version of the paper, we will add a more nuanced discussion of this point to the Discussion section or expand our existing discussion in the Introduction.\n\n---\n\n### **Delta NC metric**\n\nWe agree that one way to increase the score would be to lower the S(rNC). However, using the same example, if a model which didn’t already know that “uno, dos, tres” means “1, 2, 3” in Spanish could match “uno” to Spanish from context alone, that would be more convincing evidence of reasoning than if GPT-4o could do so. This is not actually a stance on the usefulness of having exposure to many different languages, but a stance on the quality of evidence that can be given for reasoning when a model does have previous exposure. **Essentially, we are not awarding credit for answers which seem likely to be memorized.** If the headline scores were close to 100%, this could be problematic, but at present we have plenty of room.\n\n---\n\n### **Tokenization and Reading Generated Text**\n\nThe tokenization point is an interesting one and not what we expected to find. We expected to see significant performance improvements between GPT-4 and GPT-4o for this reason, but do not, leading us to believe that better tokenizers are not the most important factor here, though they may play some role. **We did read through the model responses in order to produce Section 5.1 (see L222)**, where we discuss common error types which appear across models. Command R+ did appear to have tokenization issues in a few cases which led to degeneracy, but the other models listed did not. As noted in that section (see L229), one of the most common error types was to reproduce words from the context which were not the correct answer, again suggesting that the tokenizations were not the bottleneck here.\n\n**Based on your recommendation, we have now run the Aya 23 35B model on the benchmark as well.** We found that the performance was similar to that of Llama 3 8B in level and in which questions were answered correctly (see attachment). This is consistent with the existing results, and suggests that multilingual tokenizers do not confer a meaningful advantage in performance on this benchmark.\n\n**Action:** We will add Aya 23 35B to the analyses in the paper. We will also add an additional discussion of explicitly multilingual models and tokenizers (Aya 23, GPT-4o).\n\n---\n\n### **COT**\nIt is certainly possible that chain of thought prompting would improve scores on this benchmark. However, chain of thought is considerably more expensive and would have prevented us from running as many different models as we did. We have made the benchmark simple for others to run, which enables other prompting approaches to be tested by others in the future.\n\n**Action:** We have nearly finished integrating the benchmark with the Eleuther Harness (https://github.com/EleutherAI/lm-evaluation-harness), which should make it even easier to pick up and use. We will expand the discussion to our limitations about COT, and recommend it as a low-hanging fruit for future research.\n\n---\n### **Killer examples in main paper**\n\nSection 5.1 (line 222) provides a qualitative examination of the types of errors which appear beyond the raw metrics. Given space limitations we put the full text examples in the appendices.\n\n**Action:** We will add a killer example to the main paper for camera-ready demonstrating errors. \n\n---\nThank you again for your detailed and thoughtful feedback.  **We hope we have addressed your concerns and you might consider increasing the score in line with our responses, additional results from Aya, and the other reviewers’ comments.**"
+        },
+        "pdf": {
+          "value": "/pdf/12b24737ddc8184b21f23b4bce370306932d2e7a.pdf"
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Rebuttal",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1723561741230,
+      "mdate": 1731501193821,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "DPKbPtWacA",
+      "forum": "cLga8GStdk",
+      "replyto": "9nvqc8631X",
+      "content": {
+        "rebuttal": {
+          "value": "Thank you very much for your feedback! We’re glad to hear from someone else in the Linguistics Olympiad community that likes the paper. If you’re interested in running follow-up work with the dataset, feel free to reach out with any questions. We highlighted the most interesting/common error patterns we found in the paper, but a deeper dive into the types of responses given would probably turn up interesting insights into how LLMs behave. We haven’t been able to add the multimodal questions yet, but if the benchmark becomes popular that is definitely something we will prioritize. Thanks again!\n\n**Action:** We have nearly finished integrating the benchmark with the Eleuther Harness (https://github.com/EleutherAI/lm-evaluation-harness), which should make it even easier to pick up and use. \n\n**Action:** We will add connections to the analogical reasoning work in our Related Work section. Do you have any particular citations from your expertise that represent the area well? Thank you."
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Rebuttal",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1723560141209,
+      "mdate": 1731501193955,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "0GMoZhIJ5z",
+      "forum": "cLga8GStdk",
+      "replyto": "bPk7WOZ0wq",
+      "content": {
+        "rebuttal": {
+          "value": "Thank you very much for your feedback! We appreciate your strong rating and helpful feedback. The two concerns that you raise are both concerns we also had in writing the paper, and we chose our current approach as the best of imperfect options. We would be happy to hear your independent thoughts about how to improve.\n\n---\n### **Metrics and Exact Matching**\nWe tested BLEU, ROUGE, and exact match scores. However, the correct answers for questions often contain only 1-2 words. In these short text settings,  BLEU and ROGUE metrics are equivalent or more misleading than exact match.\n\n**Action:** We already have a discussion of this (L266-L267) but can expand it for camera ready with an example for clear interpretation of the issue. \n\nHuman test takers can sometimes be given partial credit for subwords. We considered assigning partial credit for the model evaluations, but the process was ultimately too manual for automated scoring. We agree this may be somewhat harsh, but felt that since the puzzles so often involve relationships between spelling and meaning, that precision is essential.\n\n**Action:** We have a discussion of this (L160-163) but can expand it for camera ready with an example for clear interpretation of the issue.\n\n---\n### **Baselines**\nWe have the mean human scores on each test, but chose not to include them. Since the human test takers range widely in age and ability, and our exact match scoring is less forgiving than the complex rubrics used for humans, we felt that a direct comparison could be misleading (not comparing like for like). \n\n**Action:** It would be feasible for us to include these scores and run some correlation analysis. We would be happy to hear your thoughts on whether or how this would be a useful inclusion in some form to improve interpretability.\n\n---\nThank you again for your positive review, and for your helpful feedback."
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Rebuttal",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1723559936422,
+      "mdate": 1731501194088,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "KGbqMm2wCp",
+      "forum": "cLga8GStdk",
+      "replyto": "1Uhb9tfQYo",
+      "content": {
+        "rebuttal": {
+          "value": "Thank you very much for your feedback! We appreciate your strong rating and confidence in the quality of our results.\n\nWe definitely understand your concern about the generalisability of linguistic problem solving as a task. As you note, we chose linguistic problems for partly practical reasons regarding contamination, but we do think that skills being tested would transfer to a wide range of contexts. The main reason for this is the nature of the problems themselves, which are more about reasoning than linguistics in most cases. As an example, problems tend to ask things like “Given these example translated words, how would you create the plural form of this word X?” While this is a question about linguistics, solving it involves noticing patterns in the provided information and generalizing them to new information. We therefore think that although language problems are a narrower area, the abilities being tested are broadly applicable. Since “reasoning” is such a difficult concept to measure on its own, our approach is similar to other papers which try to assess reasoning through proxy tasks which are not themselves very useful (e.g. Chollet 2019).\n\n**Action:** We will clarify this specific discussion point, for example by providing an example puzzle in the main body so that readers can see what is being assessed. We will also add this discussion of generalisability and naturalistic tasks to our limitations.\n\nThank you again for your positive review, and for the time spent reading this paper."
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Rebuttal",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1723559434976,
+      "mdate": 1731501194214,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "1Uhb9tfQYo",
+      "forum": "cLga8GStdk",
+      "replyto": "cLga8GStdk",
+      "content": {
+        "title": {
+          "value": "Well-written paper and interesting dataset"
+        },
+        "summary_and_contributions": {
+          "value": "The authors contribute a linguistic reasoning dataset in low-resource and extinct languages, drawn from the UK linguistics olympiad. They apply 11 advanced large language models to the dataset and analyze their performance, and so that closed models tend to outperform open models, especially on rather simple problems."
+        },
+        "review": {
+          "value": "This was an exemplary paper. The authors explain the rational for choosing the domain linguistic reasoning over low-resource and extinct languages, and for including and excluding specific examples. They test a solid set of baseline models on the dataset---which includes testing for data contamination by removing context---and their analysis is quantitative and qualitative. Overall, this is a strong paper."
+        },
+        "strengths": {
+          "value": "The writing of the paper and the results are both well-explained and solid."
+        },
+        "rating": {
+          "value": 9
+        },
+        "opportunities_for_improvement": {
+          "value": "My biggest concern with the paper is, though I understand the rational for choosing this domain, from the perspective of reducing the possible of data contamination. I'm not convinced that solving language problems posed to people who don't know the language is an informative domain for testing how LLMs might perform in the field. The problem seems quite artificial and the authors don't seem to address weakness in the paper, as far as I can tell."
+        },
+        "confidence": {
+          "value": 4
+        },
+        "limitations": {
+          "value": "Yes."
+        },
+        "correctness": {
+          "value": "Yes."
+        },
+        "clarity": {
+          "value": "Yes."
+        },
+        "relation_to_prior_work": {
+          "value": "Yes."
+        },
+        "documentation": {
+          "value": "Yes."
+        },
+        "ethics": {
+          "value": "No."
+        },
+        "flag_for_ethics_review": {
+          "value": "2: No, there are no or only very minor ethics concerns"
+        },
+        "additional_feedback": {
+          "value": "N/A"
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Official_Review",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1721835062613,
+      "mdate": 1731500827540,
+      "nonreaders": [],
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_3gU2"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_3gU2"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "bPk7WOZ0wq",
+      "forum": "cLga8GStdk",
+      "replyto": "cLga8GStdk",
+      "content": {
+        "title": {
+          "value": "A well-designed and impactful low-resource reasoning benchmark with insightful results"
+        },
+        "summary_and_contributions": {
+          "value": "The paper introduces LINGOLY benchmark which serves as a reasoning benchmark for evaluating LLMs in the very low-resource or extinct languages to protect against data contamination in LLMs that leads to memorization process instead of reasoning. The benchmark comprises of 1133 questions taken from puzzles of the United Kingdom Linguistics Olympiad (UKLO) which are designed to be solvable with no prior knowledge of the language(s) being tested and are often low-resource languages. Permission to use all the puzzles have also been granted by all the puzzle authors. The benchmark covers various question types with varying difficulty, subject, language, and format. To further prevent the risk of memorization in LLMs, the paper also introduces ΔNC which indicates the performance of LLMs relative to the no context performance of the LLMs. The benchmark covers 11 LLMs with 3 open and 8 closed LLMs. Detailed discussion covering various aspects on the benchmark and a manual error analysis are also discussed in the paper, providing meanungful insights that will be beneficial for future works. The paper also suggests that the LLMs evaluated have limited reasoning abilities about low-resource languages, and do not perform the multi-step reasoning required in the harder questions. Lastly, the paper conjectures that instruction-following abilities may bet the reason of why there is a huge performance gaps between the open and closed LLMs."
+        },
+        "review": {
+          "value": "The paper introduces a novel reasoning benchmark that minimizes the data contamination in LLMs through the use of low-resource and extinct languages reasoning questions collected from puzzles of the United Kingdom Linguistics Olympiad (UKLO). The benchmark covers many languages from various language families with detailed description on various aspects that are presented in the dataset, i.e., subjects, formats, and difficulty level. Data construction is clearly defined including clear exclusion criteria of the puzzle in the benchmark. The experiment design is also well described with the introduction of ΔNC as an additional metric to further prevent the risk of data memorization in LLMs. Discussion of the result is satisfying with enough detail and consideration made in describing and analyzing the results. Overal, the paper provides an interesting and impactful benchmark for reasoning in low-resource languages. Nonetheless, there are two limitations in this paper: 1) the existing analysis largely depends on exact matching between prediction and answers which may not give an accurate illustration of the reasoning ability in LLMs, and 2) There is no other baselines or human level performance that is used for comparison of the results which makes it difficult to interpret the existing performance of LLMs."
+        },
+        "strengths": {
+          "value": "- The introduce LINGOLY benchmark is significant and impactful for future works in evaluating the reasoning ability of LLMs\n- The paper provides complete details about the benchmark construction, experiment setting, and results\n- The paper provides interesting insight on the limitation of LLMs' reasoning ability in low-resource languages and the failure of LLMs in performing the multi-step reasoning required for harder questions in the benchmark\n- The paper is well written and easy to follow"
+        },
+        "rating": {
+          "value": 10
+        },
+        "opportunities_for_improvement": {
+          "value": "- The existing analysis largely depends on exact matching between prediction and answers which may not give an accurate illustration of the reasoning ability in LLMs\n- There is no other baselines or human level performance that is used for comparison of the results which makes it difficult to interpret the existing performance of LLMs"
+        },
+        "confidence": {
+          "value": 4
+        },
+        "limitations": {
+          "value": "Yes, limitation is properly addressed in the paper"
+        },
+        "correctness": {
+          "value": "Yes, the benchmark creation is valid and the experiment setting makes sense"
+        },
+        "clarity": {
+          "value": "The paper is well-written"
+        },
+        "relation_to_prior_work": {
+          "value": "The paper show a clear comparison with prior works on reasoning benchmark and how they explore ways to mitigate data contamination"
+        },
+        "documentation": {
+          "value": "Yes, a complete details is provided regarding the dataset collection, availability, maintenance, and responsible use"
+        },
+        "ethics": {
+          "value": "-"
+        },
+        "flag_for_ethics_review": {
+          "value": "2: No, there are no or only very minor ethics concerns"
+        },
+        "additional_feedback": {
+          "value": "-"
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Official_Review",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1721556836769,
+      "mdate": 1731500827726,
+      "nonreaders": [],
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_CkJb"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_CkJb"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "9nvqc8631X",
+      "forum": "cLga8GStdk",
+      "replyto": "cLga8GStdk",
+      "content": {
+        "title": {
+          "value": "A very interesting work on how linguistic olympiads can inform llm evaluations"
+        },
+        "summary_and_contributions": {
+          "value": "This paper introduces the LingOly benchmark, which consists of 1,133 linguistic olympiad problems. The benchmark covers a wide range of low-resource languages and has multiple problem types. Evaluated on 11 state-of-the-art LLMs, the benchmark is challenging enough and may pose future directions in this field."
+        },
+        "review": {
+          "value": "Overall, I like this paper, it poses some new interesting topics to the llm evaluation field by leveraging existing OL problems. Evaluations were also made correctly and in a satisfying way. For a detailed review, see the strengths & weaknesses sections."
+        },
+        "strengths": {
+          "value": "- The topic is extremely interesting, and I enjoy reading this paper. It's nice to see the authors did great work collecting all these linguistic olympiad problems and making this dataset. Even greater, permissions are received from most of the problems' authors. I can imagine the difficulty behind this. Personally, I have been thinking of how to introduce the linguistics olympiad domain to the LLM community for a long time.\n\n- It covers a wide range of tasks. Evaluation metrics are well-designed. The $\\Delta_{NC}$ is a good measurement for the real capabilities beyond memorization.\n\n- Interesting findings and may even have a broader impact. For example, what kind of linguistic capabilities do LLMs acquire first, and how is performance related to language resourcefulness.\n\n- The benchmark is constructed carefully. I can see canary strings, proper jsonl formats, well-designed prompt templates, and reasonable choice of baseline models. Good job."
+        },
+        "rating": {
+          "value": 8
+        },
+        "opportunities_for_improvement": {
+          "value": "I think most of the weaknesses are already mentioned by the author. For example, some of the multimodal (or non-latin scripts) are not tackled (and these problems are actually quite interesting from my personal experience with NACLO). Moreover, connections can be made to some analogical reasoning work, as some of the linguistic olympiad problems (especially rosetta stone) are closely related to analogical mapping."
+        },
+        "confidence": {
+          "value": 5
+        },
+        "limitations": {
+          "value": "Yes, the authors adequately addressed the limitations. No foreseeable negative societal impact of their work."
+        },
+        "correctness": {
+          "value": "Yes, claims are made correctly. Yes, it is constructed in a sound way and is documented in detail."
+        },
+        "clarity": {
+          "value": "Yes, it is well-written and easy to read. Some improvements can be made in the introduction section (e.g., how to bring this work to a broader audience, for example, analogical reasoning?)."
+        },
+        "relation_to_prior_work": {
+          "value": "Yes."
+        },
+        "documentation": {
+          "value": "Yes."
+        },
+        "ethics": {
+          "value": "No ethical concerns."
+        },
+        "flag_for_ethics_review": {
+          "value": "2: No, there are no or only very minor ethics concerns"
+        },
+        "additional_feedback": {
+          "value": "Maybe including one detailed problem example might be more eye-catching and make audiences who are not familiar with OL easier to read."
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Official_Review",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1721458414817,
+      "mdate": 1731500827892,
+      "nonreaders": [],
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_vFZb"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_vFZb"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "cUBJVkvSoH",
+      "forum": "cLga8GStdk",
+      "replyto": "cLga8GStdk",
+      "content": {
+        "title": {
+          "value": "Review"
+        },
+        "summary_and_contributions": {
+          "value": "This work presents LingOly, a benchmark of linguistic reasoning problems especially focusing on low-resource languages. Experiments demonstrate that these problems are challenging to open and closed LLMs, especially the harder reasoning puzzles."
+        },
+        "review": {
+          "value": "- A general comment: why focus on memorization in the introduction/motivation of this work? To me the low-resource and linguistic knowledge angle is already very good, while this work does not take explicit steps to mitigate data contamination in benchmark construction. Maybe the authors will say the \"no-context baseline\" represents the memorization-free aspect, which brings to the next point.\n\n- For the no-context baseline and specifically $\\Delta_{NC}$, the authors claim that \"A higher $\\Delta_{NC}$ indicates a greater ability to use the 179 information provided in the question context to generate the correct answers.\" (lines 178-179) For $\\Delta_{NC}$ to be higher, $S(r_{NC})$ needs to be lower, but isn't it a good thing that LLMs have good priors about low-resource languages, such that they could reason correctly even without context? I feel like the boundary of what is bad \"memorization\" and \"contamination\" versus what is good \"memorization\" and \"knowledge\" of low-resource languages is a bit blurry here.\n\n- For some of the LLMs, are they really multilingual enough for evaluation on \"low-resource and extinct languages\"? For example, gemma, llama2/3, mistral were not explicitly designed to be super multilingual, and according to my own experience the tokenization and generation is quite poor on low-resource languages such as Telugu. I wonder if 1) the authors have read the generated text to see if they are able to function in low-resource/extinct languages, 2) if it's meaningful to include not-so-multilingual LLMs in the evaluation, 3) maybe include explicitly multilingual LLMs such as Aya.\n\n- CoT was not employed in evaluation (line 188): by that you mean there is only a \"Answer:\" prompt at the end and the LLM chooses an option/answers the question in like 10 tokens? I'm not sure if this is adequate for this reasoning-intensive benchmark though.\n\n- In addition to benchmarking on LingOly, maybe some analysis could be included in the main paper that goes beyond just overall performance numbers. For example, is there any killer example that could be presented in the main paper?"
+        },
+        "strengths": {
+          "value": "+ multilingual evaluation of LLMs is important\n+ linguistic knowledge is a nice aspect to evaluate"
+        },
+        "rating": {
+          "value": 7
+        },
+        "opportunities_for_improvement": {
+          "value": "please see above"
+        },
+        "confidence": {
+          "value": 4
+        },
+        "limitations": {
+          "value": "Yes"
+        },
+        "correctness": {
+          "value": "Yes"
+        },
+        "clarity": {
+          "value": "Yes"
+        },
+        "relation_to_prior_work": {
+          "value": "Yes"
+        },
+        "documentation": {
+          "value": "Yes"
+        },
+        "ethics": {
+          "value": "No"
+        },
+        "flag_for_ethics_review": {
+          "value": "2: No, there are no or only very minor ethics concerns"
+        },
+        "additional_feedback": {
+          "value": "please see above"
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Official_Review",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit"
+      ],
+      "cdate": 1720219926187,
+      "mdate": 1731500828054,
+      "nonreaders": [],
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_zdF1"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Reviewer_zdF1"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "cLga8GStdk",
+      "forum": "cLga8GStdk",
+      "content": {
+        "title": {
+          "value": "LINGOLY: A Benchmark of Olympiad-Level Linguistic Reasoning Puzzles in Low Resource and Extinct Languages"
+        },
+        "authors": {
+          "value": [
+            "Andrew Michael Bean",
+            "Simeon Hellsten",
+            "Harry Mayne",
+            "Jabez Magomere",
+            "Ethan A Chi",
+            "Ryan Andrew Chi",
+            "Scott A. Hale",
+            "Hannah Rose Kirk"
+          ]
+        },
+        "authorids": {
+          "value": [
+            "~Andrew_Michael_Bean1",
+            "~Simeon_Hellsten1",
+            "~Harry_Mayne1",
+            "~Jabez_Magomere1",
+            "~Ethan_A_Chi1",
+            "~Ryan_Andrew_Chi1",
+            "~Scott_A._Hale1",
+            "~Hannah_Rose_Kirk1"
+          ]
+        },
+        "keywords": {
+          "value": [
+            "reasoning",
+            "language models",
+            "benchmark",
+            "linguistics"
+          ]
+        },
+        "TLDR": {
+          "value": "We introduce a difficult reasoning benchmark for language models based on linguistic olympiad problems."
+        },
+        "abstract": {
+          "value": "In this paper, we present the LingOly benchmark, a novel benchmark for advanced reasoning abilities in large language models. Using challenging Linguistic Olympiad puzzles, we evaluate (i) capabilities for in-context identification and generalisation of linguistic patterns in very low-resource or extinct languages, and (ii) abilities to follow complex task instructions. The LingOly benchmark covers more than 90 mostly low-resource languages, minimising issues of data contamination, and contains 1,133 problems across 6 formats and 5 levels of human difficulty. We assess performance with both direct accuracy and comparison to a no-context baseline to penalise memorisation. Scores from 11 state-of-the-art LLMs demonstrate the benchmark to be challenging, and models perform poorly on the higher difficulty problems. On harder problems, even the top model only achieved 38.7% accuracy, a 24.7% improvement over the no-context baseline. Large closed models typically outperform open models, and in general, the higher resource the language, the better the scores. These results indicate, in absence of memorisation, true multi-step out-of-domain reasoning remains a challenge for current language models."
+        },
+        "supplementary_material": {
+          "value": "/attachment/c0ef9c8d638fbff03d3b493e3a18bd2a3e0c5297.pdf"
+        },
+        "venue": {
+          "value": "NeurIPS 2024 Track Datasets and Benchmarks Oral"
+        },
+        "venueid": {
+          "value": "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track"
+        },
+        "pdf": {
+          "value": "/pdf/fd0fa185e8ba58deb9d9724f5d3e3202dfe21875.pdf"
+        },
+        "_bibtex": {
+          "value": "@inproceedings{\nbean2024lingoly,\ntitle={{LINGOLY}: A Benchmark of Olympiad-Level Linguistic Reasoning Puzzles in Low Resource and Extinct Languages},\nauthor={Andrew Michael Bean and Simeon Hellsten and Harry Mayne and Jabez Magomere and Ethan A Chi and Ryan Andrew Chi and Scott A. Hale and Hannah Rose Kirk},\nbooktitle={The Thirty-eight Conference on Neural Information Processing Systems Datasets and Benchmarks Track},\nyear={2024},\nurl={https://openreview.net/forum?id=cLga8GStdk}\n}"
+        },
+        "paperhash": {
+          "value": "bean|lingoly_a_benchmark_of_olympiadlevel_linguistic_reasoning_puzzles_in_low_resource_and_extinct_languages"
+        }
+      },
+      "invitations": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Submission",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Post_Submission",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Supplementary_Material",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Camera_Ready_Revision"
+      ],
+      "cdate": 1717064282319,
+      "pdate": 1727347177765,
+      "odate": 1731500249025,
+      "mdate": 1731500249038,
+      "signatures": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "writers": [
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+        "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+      ],
+      "readers": [
+        "everyone"
+      ],
+      "license": "CC BY-NC 4.0"
+    }
+  ]
+}

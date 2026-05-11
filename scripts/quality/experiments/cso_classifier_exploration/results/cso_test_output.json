@@ -1,0 +1,53 @@
+{
+  "test_1": {
+    "input": "Machine learning and deep neural networks for natural language processing",
+    "output": {
+      "syntactic": [
+        "machine learning",
+        "neural networks",
+        "natural language processing"
+      ],
+      "semantic": [
+        "neural networks",
+        "natural language understanding",
+        "natural language processing",
+        "natural languages",
+        "machine learning"
+      ],
+      "union": [
+        "natural language processing",
+        "natural languages",
+        "machine learning",
+        "neural networks",
+        "natural language understanding"
+      ],
+      "enhanced": [
+        "artificial intelligence",
+        "linguistics",
+        "semantics",
+        "knowledge representation",
+        "speech recognition"
+      ]
+    }
+  },
+  "test_2": {
+    "input": {
+      "title": "Attention Is All You Need",
+      "abstract": "We propose the Transformer, based on attention mechanisms for sequence transduction"
+    },
+    "output": {
+      "syntactic": [
+        "attention mechanism",
+        "encoder-decoder"
+      ],
+      "semantic": [],
+      "union": [
+        "attention mechanism",
+        "encoder-decoder"
+      ],
+      "enhanced": [
+        "deep learning"
+      ]
+    }
+  }
+}

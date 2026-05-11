@@ -1,0 +1,8 @@
+enabled: true
+database: skg_pipeline_production
+uri_env: SKG_MONGODB_URI
+papers_collection: papers
+raw_responses_collection: raw_responses
+pipeline_jobs_collection: pipeline_jobs
+server_selection_timeout_ms: 5000
+connect_timeout_ms: 10000

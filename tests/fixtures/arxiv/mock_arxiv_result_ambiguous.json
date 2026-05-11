@@ -1,0 +1,18 @@
+[
+  {
+    "short_id": "2104.02341v1",
+    "entry_id": "http://arxiv.org/abs/2104.02341v1",
+    "title": "Graph Neural Models for Scientific Papers",
+    "authors": ["Alice Smith", "Bob Lee", "Carol Chen"],
+    "primary_category": "cs.LG",
+    "categories": ["cs.LG"]
+  },
+  {
+    "short_id": "2104.02342v1",
+    "entry_id": "http://arxiv.org/abs/2104.02342v1",
+    "title": "Graph Neural Model for Scientific Paper",
+    "authors": ["Alice Smith", "Bob Lee", "Carol Chen"],
+    "primary_category": "cs.LG",
+    "categories": ["cs.LG"]
+  }
+]

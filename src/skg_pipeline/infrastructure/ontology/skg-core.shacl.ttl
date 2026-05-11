@@ -1,0 +1,245 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+
+<https://duyhxm.github.io/skg-ontology/core/shapes> a sh:NodeShape ;
+    sh:targetClass skg:ScholarlyEntity ;
+    sh:severity sh:Info .
+
+skg:ScholarlyWorkShape a sh:NodeShape ;
+    sh:targetClass skg:ScholarlyWork ;
+    sh:property [
+        sh:path dcterms:title ;
+        sh:minCount 1 ;
+        sh:datatype xsd:string ;
+        sh:message "ScholarlyWork must include dcterms:title as xsd:string."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path dcterms:issued ;
+        sh:minCount 1 ;
+        sh:datatype xsd:gYear ;
+        sh:message "ScholarlyWork must include dcterms:issued with datatype xsd:gYear."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path dcterms:abstract ;
+        sh:datatype xsd:string ;
+        sh:maxCount 1 ;
+        sh:message "If present, dcterms:abstract must be xsd:string."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path schema:url ;
+        sh:datatype xsd:anyURI ;
+        sh:maxCount 1 ;
+        sh:message "If present, schema:url must be xsd:anyURI."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path schema:contentUrl ;
+        sh:datatype xsd:anyURI ;
+        sh:maxCount 1 ;
+        sh:message "If present, schema:contentUrl must be xsd:anyURI."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path skg:hasAuthor ;
+        sh:nodeKind sh:IRI ;
+        sh:node [
+            sh:or (
+                [ sh:class skg:Agent ]
+                [ sh:class skg:Person ]
+                [ sh:class skg:Organization ]
+            )
+        ] ;
+        sh:minCount 1 ;
+        sh:message "skg:hasAuthor values must be IRIs typed as skg:Agent (or explicit subclasses in this profile)."@en ;
+        sh:severity sh:Violation ;
+    ] .
+
+skg:PersonShape a sh:NodeShape ;
+    sh:targetClass skg:Person ;
+    sh:property [
+        sh:path schema:name ;
+        sh:minCount 1 ;
+        sh:datatype xsd:string ;
+        sh:message "Person must include schema:name."@en ;
+        sh:severity sh:Violation ;
+    ] .
+
+skg:OrganizationShape a sh:NodeShape ;
+    sh:targetClass skg:Organization ;
+    sh:property [
+        sh:path schema:name ;
+        sh:minCount 1 ;
+        sh:datatype xsd:string ;
+        sh:message "Organization must include schema:name."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path schema:addressCountry ;
+        sh:datatype xsd:string ;
+        sh:maxCount 1 ;
+        sh:message "If present, schema:addressCountry must be xsd:string."@en ;
+        sh:severity sh:Violation ;
+    ] .
+
+skg:IdentifierAnnotationShape a sh:NodeShape ;
+    sh:targetSubjectsOf skg:hasIdentifierValue ;
+    sh:property [
+        sh:path rdf:subject ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:class skg:ScholarlyWork ;
+        sh:message "Identifier annotation subject must be skg:ScholarlyWork."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path rdf:predicate ;
+        sh:hasValue skg:hasIdentifier ;
+        sh:message "Identifier annotation must target skg:hasIdentifier predicate."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path rdf:object ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:class skg:IdentifierScheme ;
+        sh:message "Identifier annotation object must be skg:IdentifierScheme."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path skg:hasIdentifierValue ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+        sh:message "Identifier annotation must have exactly one skg:hasIdentifierValue."@en ;
+        sh:severity sh:Violation ;
+    ] .
+
+skg:TopicAnnotationShape a sh:NodeShape ;
+    sh:targetSubjectsOf skg:sourceSystem ;
+    sh:property [
+        sh:path rdf:subject ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:class skg:ScholarlyWork ;
+        sh:message "Topic annotation subject must be skg:ScholarlyWork."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path rdf:predicate ;
+        sh:hasValue skg:hasSourceTopic ;
+        sh:message "Topic annotation must target skg:hasSourceTopic predicate."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path rdf:object ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:class skg:SourceTopic ;
+        sh:message "Topic annotation object must be skg:SourceTopic."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path skg:sourceSystem ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+        sh:message "Topic annotation must include one skg:sourceSystem."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path skg:confidenceScore ;
+        sh:datatype xsd:decimal ;
+        sh:minInclusive 0.0 ;
+        sh:maxInclusive 1.0 ;
+        sh:maxCount 1 ;
+        sh:message "If present, skg:confidenceScore must be xsd:decimal in [0,1]."@en ;
+        sh:severity sh:Warning ;
+    ] .
+
+skg:AuthorAffiliationAnnotationShape a sh:NodeShape ;
+    sh:targetSubjectsOf skg:affiliatedWith ;
+    sh:property [
+        sh:path rdf:subject ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:class skg:ScholarlyWork ;
+        sh:message "Author-affiliation annotation subject must be skg:ScholarlyWork."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path rdf:predicate ;
+        sh:hasValue skg:hasAuthor ;
+        sh:message "Author-affiliation annotation must target skg:hasAuthor predicate."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path rdf:object ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:node [
+            sh:or (
+                [ sh:class skg:Agent ]
+                [ sh:class skg:Person ]
+                [ sh:class skg:Organization ]
+            )
+        ] ;
+        sh:message "Author-affiliation annotation object must be skg:Agent (or explicit subclass)."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:path skg:affiliatedWith ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:class skg:Organization ;
+        sh:message "Author-affiliation annotation object of skg:affiliatedWith must be skg:Organization."@en ;
+        sh:severity sh:Violation ;
+    ] .
+
+skg:PaperRelationShape a sh:NodeShape ;
+    sh:targetClass skg:ScholarlyWork ;
+    sh:property [
+        sh:path skg:proposes ;
+        sh:node [
+            sh:or (
+                [ sh:class skg:Model ]
+                [ sh:class skg:Architecture ]
+                [ sh:class skg:Method ]
+                [ sh:class skg:Task ]
+                [ sh:class skg:Dataset ]
+            )
+        ] ;
+        sh:severity sh:Violation ;
+        sh:message "skg:proposes must target Model/Architecture/Method/Task/Dataset."@en ;
+    ] ;
+    sh:property [
+        sh:path skg:uses ;
+        sh:node [
+            sh:or (
+                [ sh:class skg:Model ]
+                [ sh:class skg:Architecture ]
+                [ sh:class skg:Method ]
+                [ sh:class skg:Dataset ]
+            )
+        ] ;
+        sh:severity sh:Violation ;
+        sh:message "skg:uses must target Model/Architecture/Method/Dataset."@en ;
+    ] ;
+    sh:property [
+        sh:path skg:addresses ;
+        sh:class skg:Task ;
+        sh:severity sh:Violation ;
+        sh:message "skg:addresses must target skg:Task."@en ;
+    ] ;
+    sh:property [
+        sh:path skg:mentions ;
+        sh:class skg:ScholarlyEntity ;
+        sh:severity sh:Warning ;
+        sh:message "skg:mentions should target skg:ScholarlyEntity."@en ;
+    ] .

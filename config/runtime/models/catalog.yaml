@@ -1,0 +1,28 @@
+models:
+  - id: pdfmd.grobid
+    provider: grobid
+    model_name: grobid-default
+    modality: pdf_to_markdown
+    parameters:
+      timeout_seconds: 30
+  - id: pdfmd.gpt4o-mini
+    provider: openai
+    model_name: gpt-4o-mini
+    modality: pdf_to_markdown
+    parameters:
+      temperature: 0.0
+      max_output_tokens: 4096
+  - id: entity.openai.gpt4o-mini
+    provider: openai
+    model_name: gpt-4o-mini
+    modality: entity_extraction
+    parameters:
+      temperature: 0.0
+      max_output_tokens: 2048
+  - id: llm.vllm.qwen3.6-27b
+    provider: vllm
+    model_name: qwen3.6-27b
+    modality: text_generation
+    parameters:
+      temperature: 0.0
+      max_output_tokens: 2048

@@ -1,0 +1,16 @@
+{
+  "run_id": "test-run-001",
+  "job_id": "test-job-001",
+  "filename": "skg-test-job-001.ttls",
+  "iri_namespaces": {
+    "skgr": "https://duyhxm.github.io/skg-ontology/resource/core/",
+    "skgr-neurips": "https://duyhxm.github.io/skg-ontology/resource/neurips/"
+  },
+  "papers_processed": 2,
+  "exported_at": "2026-05-09T12:00:00Z",
+  "store_stats": {
+    "quads": 42,
+    "triples": 42,
+    "named_graphs": 0
+  }
+}

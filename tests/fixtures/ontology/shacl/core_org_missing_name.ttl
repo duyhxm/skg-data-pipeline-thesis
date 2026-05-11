@@ -1,0 +1,15 @@
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://example.org/skg/> .
+
+ex:paper_org_name_missing a skg:ScholarlyWork ;
+    dcterms:title "Organization name missing" ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    skg:hasAuthor ex:author_with_org .
+
+ex:author_with_org a skg:Person ;
+    schema:name "Alice" .
+
+ex:org_missing_name a skg:Organization .

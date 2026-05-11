@@ -1,0 +1,20 @@
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://example.org/skg/> .
+
+ex:paper_confidence_dtype a skg:ScholarlyWork ;
+    dcterms:title "Confidence datatype invalid" ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    skg:hasAuthor ex:author1 ;
+    skg:hasSourceTopic ex:topic1 .
+
+ex:author1 a skg:Person ;
+    schema:name "Alice" .
+
+ex:topic1 a skg:SourceTopic .
+
+<< ex:paper_confidence_dtype skg:hasSourceTopic ex:topic1 >>
+    skg:sourceSystem "arxiv_api" ;
+    skg:confidenceScore "0.81"^^xsd:float .

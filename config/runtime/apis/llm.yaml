@@ -1,0 +1,19 @@
+enabled: true
+transport: requests
+auth:
+  secret_refs:
+    api_key: llm.api_key
+timeouts:
+  connect_seconds: 5.0
+  read_seconds: 120.0
+  total_seconds: 180.0
+retry:
+  max_retries: 3
+  initial_delay_seconds: 1.0
+  backoff_factor: 2.0
+  max_delay_seconds: 30.0
+  retry_on_status_codes: [429, 500, 502, 503, 504]
+rate_limit:
+  mode: none
+concurrency:
+  max_inflight: 4

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schemas/runtime/task_model_profile.schema.json
+task: pdf_to_markdown
+default_model_id: pdfmd.grobid
+candidate_model_ids:
+  - pdfmd.grobid
+  - pdfmd.gpt4o-mini
+evaluation_metric_ids:
+  - markdown_structure_f1
+  - citation_span_recall

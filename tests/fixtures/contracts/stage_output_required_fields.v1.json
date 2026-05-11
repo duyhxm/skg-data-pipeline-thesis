@@ -1,0 +1,34 @@
+{
+  "ingest": [
+    "run_context",
+    "records",
+    "module_execution_manifest"
+  ],
+  "normalize": [
+    "run_context",
+    "records"
+  ],
+  "quality_control": [
+    "run_context",
+    "records",
+    "resolution_summary"
+  ],
+  "enrich": [
+    "run_context",
+    "records",
+    "module_execution_manifest"
+  ],
+  "finalize": [
+    "run_context",
+    "records",
+    "registry_manifest_summary"
+  ],
+  "rdf_export": [
+    "run_context",
+    "export_batches"
+  ],
+  "triplestore_load": [
+    "run_context",
+    "load_jobs"
+  ]
+}

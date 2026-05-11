@@ -1,0 +1,48 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project Data (Generated — not tracked)
+/data/
+/output/
+/logs/
+
+# OS
+.DS_Store
+
+# Large generated files
+/tests/artifacts/
+
+# Caches
+.mypy_cache/
+.ruff_cache/
+.gitnexus/
+node_modules/

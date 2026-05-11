@@ -1,0 +1,29 @@
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://example.org/skg/> .
+
+ex:paper1 a skg:ScholarlyWork ;
+    dcterms:title "A valid work" ;
+    dcterms:abstract "A short abstract."^^xsd:string ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    schema:url "https://openreview.net/forum?id=paper1"^^xsd:anyURI ;
+    schema:contentUrl "https://arxiv.org/abs/2501.00001"^^xsd:anyURI ;
+    skg:hasAuthor ex:author1 ;
+    skg:addresses ex:task1 ;
+    skg:proposes ex:model1 ;
+    skg:uses ex:dataset1 ;
+    skg:mentions ex:topic1 .
+
+ex:author1 a skg:Person ;
+    schema:name "Alice" .
+
+ex:org1 a skg:Organization ;
+    schema:name "Example Lab" ;
+    schema:addressCountry "VN"^^xsd:string .
+
+ex:task1 a skg:Task .
+ex:model1 a skg:Model .
+ex:dataset1 a skg:Dataset .
+ex:topic1 a skg:ScholarlyEntity .

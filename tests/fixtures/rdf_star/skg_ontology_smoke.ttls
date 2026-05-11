@@ -1,0 +1,42 @@
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix skgr: <https://duyhxm.github.io/skg-ontology/resource/core/> .
+@prefix exr: <https://duyhxm.github.io/skg-ontology/resource/test/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Minimal SKG ontology-aligned RDF-star fixture.
+# This file is intentionally tiny and deterministic: it exists to validate
+# quoted triples + edge annotations load/query correctly in both pyoxigraph and GraphDB.
+
+skgr:doiScheme a skg:IdentifierScheme .
+
+exr:paper_test_001 a skg:ScholarlyWork ;
+    dcterms:title "RDF-star smoke test paper"^^xsd:string ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    skg:hasAuthor exr:author_test_alice ;
+    skg:hasIdentifier skgr:doiScheme ;
+    skg:hasSourceTopic exr:topic_test_cs_lg .
+
+exr:author_test_alice a skg:Person ;
+    schema:name "Alice Test"^^xsd:string .
+
+exr:org_test_ou a skg:Organization ;
+    schema:name "Open University (Test)"^^xsd:string ;
+    schema:addressCountry "VN"^^xsd:string .
+
+exr:topic_test_cs_lg a skg:SourceTopic .
+
+# 1) Identifier edge annotation contract
+<< exr:paper_test_001 skg:hasIdentifier skgr:doiScheme >>
+    skg:hasIdentifierValue "10.5555/smoke.2025.001" .
+
+# 2) Topic edge annotation contract
+<< exr:paper_test_001 skg:hasSourceTopic exr:topic_test_cs_lg >>
+    skg:sourceSystem "arxiv_api" ;
+    skg:confidenceScore "0.93"^^xsd:decimal .
+
+# 3) Author affiliation edge annotation contract (publication-specific)
+<< exr:paper_test_001 skg:hasAuthor exr:author_test_alice >>
+    skg:affiliatedWith exr:org_test_ou .
+

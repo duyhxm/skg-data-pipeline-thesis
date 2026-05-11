@@ -1,0 +1,26 @@
+profile_id: live_safe
+description: Live-safe ingest trial profile with conservative fetch settings.
+module_plan_defaults:
+  metadata_collect: true
+  arxiv_enrich: true
+  pdf_discovery: false
+  pdf_download: false
+  pdf_to_markdown: false
+  markdown_quality_check: false
+source_request_defaults:
+  source_name: openreview
+  year: 2024
+  track: Conference
+  fetch_config:
+    use_seeded_data: false
+    api_version_default: v2
+    fetch_forum_notes: false
+allowed_run_overrides:
+  - source_request.year
+  - source_request.track
+  - source_request.fetch_config.venue_id
+  - source_request.fetch_config.fetch_forum_notes
+tracking_tags:
+  - ingest
+  - trial
+  - live-safe

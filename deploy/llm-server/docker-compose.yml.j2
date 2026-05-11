@@ -1,0 +1,90 @@
+services:
+{% for model in models %}
+  vllm-{{ model.name }}:
+{% if gpu_backend == "rocm" %}
+    image: vllm/vllm-openai-rocm:latest
+    group_add:
+      - video
+    devices:
+      - /dev/kfd:/dev/kfd
+      - /dev/dri:/dev/dri
+    cap_add:
+      - SYS_PTRACE
+    security_opt:
+      - seccomp:unconfined
+{% else %}
+    image: vllm/vllm-openai:latest
+    runtime: nvidia
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: {{ model.gpu_count }}
+              capabilities: [gpu]
+{% endif %}
+    container_name: vllm-{{ model.name }}
+    ipc: host
+    environment:
+      HF_TOKEN: ${HF_TOKEN}
+      HUGGING_FACE_HUB_TOKEN: ${HF_TOKEN}
+      HF_XET_HIGH_PERFORMANCE: "1"
+    command:
+      - "{{ model.hf_model }}"
+      - "--served-model-name"
+      - "{{ model.name }}"
+      - "--port"
+      - "{{ model.port }}"
+      - "--dtype"
+      - "{{ model.vllm_dtype }}"
+      - "--gpu-memory-utilization"
+      - "{{ model.gpu_memory_utilization }}"
+      - "--max-model-len"
+      - "{{ model.max_model_len }}"
+      - "--max-num-seqs"
+      - "{{ model.max_num_seqs }}"
+      - "--max-num-batched-tokens"
+      - "{{ model.max_num_batched_tokens }}"
+{% if gpu_backend != "rocm" and model.swap_space_gb > 0 %}
+      - "--swap-space"
+      - "{{ model.swap_space_gb }}"
+{% endif %}
+{% for extra_arg in model.extra_args %}
+      - "{{ extra_arg }}"
+{% endfor %}
+    volumes:
+      - hf_cache:/root/.cache/huggingface
+    expose:
+      - "{{ model.port }}"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:{{ model.port }}/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 40
+      start_period: 600s
+    restart: unless-stopped
+
+{% endfor %}
+  litellm:
+    image: ghcr.io/berriai/litellm:main-stable
+    container_name: litellm
+    depends_on:
+{% for model in models %}
+      vllm-{{ model.name }}:
+        condition: service_healthy
+{% endfor %}
+    ports:
+      - "4000:4000"
+    environment:
+      LITELLM_MASTER_KEY: ${LITELLM_MASTER_KEY}
+    volumes:
+      - ./litellm_config.yaml:/app/config.yaml:ro
+    command:
+      - "--config"
+      - "/app/config.yaml"
+      - "--port"
+      - "4000"
+    restart: unless-stopped
+
+volumes:
+  hf_cache:

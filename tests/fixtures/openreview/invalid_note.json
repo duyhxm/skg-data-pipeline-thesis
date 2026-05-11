@@ -1,0 +1,58 @@
+{
+  "original": "JgualIjMeM",
+  "cdate": 1621630255063,
+  "pdate": 1636492721401,
+  "odate": 1636492721401,
+  "mdate": null,
+  "tcdate": 1621630255063,
+  "tmdate": 1683307753530,
+  "ddate": null,
+  "number": 10022,
+  "content": {
+    "authorids": [
+      "~Noam_Rozen1",
+      "~Aditya_Grover1",
+      "~Maximilian_Nickel1",
+      "~Yaron_Lipman1"
+    ],
+    "authors": [
+      "Noam Rozen",
+      "Aditya Grover",
+      "Maximilian Nickel",
+      "Yaron Lipman"
+    ],
+    "keywords": [
+      "generative models",
+      "manifolds",
+      "normalizing flows"
+    ],
+    "abstract": "We are interested in learning generative models for complex geometries described via manifolds, such as spheres, tori, and other implicit surfaces. \nCurrent extensions of existing (Euclidean) generative models are restricted to specific geometries and typically suffer from high computational costs. We introduce Moser Flow (MF), a new class of generative models within the family of continuous normalizing flows (CNF). MF also produces a CNF via a solution to the change-of-variable formula, however differently from other CNF methods, its model (learned) density is parameterized as the source (prior) density minus the divergence of a neural network (NN). The divergence is a local, linear differential operator, easy to approximate and calculate on manifolds. Therefore, \nunlike other CNFs, MF does not require invoking or backpropagating through an ODE solver during training. Furthermore, representing the model density explicitly as the divergence of a NN rather than as a solution of an ODE facilitates learning high fidelity densities. Theoretically, we prove that MF constitutes a universal density approximator under suitable assumptions. Empirically, we demonstrate for the first time the use of flow models for sampling from general curved surfaces and achieve significant improvements in density estimation, sample quality, and training complexity over existing CNFs on challenging synthetic geometries and real-world benchmarks from the earth and climate sciences. ",
+    "submission_history": "",
+    "code_of_conduct": "I certify that all co-authors of this work have read and commit to adhering to the NeurIPS Statement on Ethics, Fairness, Inclusivity, and Code of Conduct.",
+    "paperhash": "rozen|moser_flow_divergencebased_generative_modeling_on_manifolds",
+    "TL;DR": "Introducing a novel generative model on manifolds based on a classical flow by Moser.",
+    "pdf": "/pdf/cc3baa7b326606195a20c0ed85a5d9b80a533dcb.pdf",
+    "checklist": "",
+    "supplementary_material": "/attachment/e9ad35e02895fb5596f46a1bc5b08b0649d00b4b.pdf",
+    "thumbnail": "",
+    "submission_history_-_venue_and_year": "",
+    "submission_history_-_improvements_made": "",
+    "_bibtex": "@inproceedings{\nrozen2021moser,\ntitle={Moser Flow: Divergence-based Generative Modeling on Manifolds},\nauthor={Noam Rozen and Aditya Grover and Maximilian Nickel and Yaron Lipman},\nbooktitle={Advances in Neural Information Processing Systems},\neditor={A. Beygelzimer and Y. Dauphin and P. Liang and J. Wortman Vaughan},\nyear={2021},\nurl={https://openreview.net/forum?id=qGvMv3undNJ}\n}",
+    "venue": "NeurIPS 2021 Oral",
+    "venueid": "NeurIPS.cc/2021/Conference"
+  },
+  "forum": "qGvMv3undNJ",
+  "referent": null,
+  "invitation": "NeurIPS.cc/2021/Conference/-/Blind_Submission",
+  "replyto": null,
+  "readers": [
+    "everyone"
+  ],
+  "nonreaders": [],
+  "signatures": [
+    "NeurIPS.cc/2021/Conference"
+  ],
+  "writers": [
+    "NeurIPS.cc/2021/Conference"
+  ]
+}

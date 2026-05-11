@@ -1,0 +1,25 @@
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://example.org/skg/> .
+
+ex:paper_ok a skg:ScholarlyWork ;
+    dcterms:title "RDF-star valid" ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    skg:hasAuthor ex:author_ok ;
+    skg:hasIdentifier ex:doi_scheme ;
+    skg:hasSourceTopic ex:topic_ok .
+
+ex:author_ok a skg:Person ;
+    schema:name "Alice" .
+
+ex:doi_scheme a skg:IdentifierScheme .
+ex:topic_ok a skg:SourceTopic .
+
+<< ex:paper_ok skg:hasIdentifier ex:doi_scheme >>
+    skg:hasIdentifierValue "10.1000/ok.1" .
+
+<< ex:paper_ok skg:hasSourceTopic ex:topic_ok >>
+    skg:sourceSystem "arxiv_api" ;
+    skg:confidenceScore "0.91"^^xsd:decimal .

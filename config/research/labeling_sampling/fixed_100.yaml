@@ -1,0 +1,63 @@
+profile_id: fixed_100
+description: >-
+  Test profile with fixed sample size of 100 records for labeling workflow.
+
+run:
+  output_root: data/07_experiments/labeling_sampling
+  random_seed: "42"
+
+source:
+  adapter_id: jsonl
+  options:
+    path: data/01_processed/neurips_arxiv_final.jsonl
+
+sampling:
+  primary_key_field: paper_id
+  field_mapping:
+    record_id: paper_id
+    publication_year: publication_year
+    conference_track: conference_track
+    authors: authors
+    pdf_url: openreview_details.pdf_url
+  field_types:
+    publication_year: integer
+    conference_track: string
+    pdf_url: string
+  allowed_values:
+    conference_track:
+      - conference
+      - datasets_and_benchmarks
+  invalid_record_policy: exclude_with_reason
+  population_filters:
+    - field: publication_year
+      op: between
+      min: 2021
+      max: 2024
+    - field: conference_track
+      op: in
+      values:
+        - conference
+        - datasets_and_benchmarks
+  output_projection:
+    - column: title
+      source_field: title
+    - column: forum_url
+      source_field: openreview_details.forum_url
+    - column: presentation_type
+      source_field: presentation_type
+  sampling_parameters:
+    sampling_mode: fixed
+    fixed_sample_size: 100
+    seed: "42"
+  eda_config:
+    emit_visualizations: false
+  complexity_buckets:
+    - label: easy
+      min_authors: 1
+      max_authors: 3
+    - label: medium
+      min_authors: 4
+      max_authors: 7
+    - label: hard
+      min_authors: 8
+      max_authors: null

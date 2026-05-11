@@ -1,0 +1,22 @@
+title:
+  path: "content.title.value"
+abstract:
+  path: "content.abstract.value"
+  default: ""
+submission_status:
+  path: "_forum_notes"
+  transformer: "extract_decision_status"
+  default: "unknown"
+presentation_type:
+  path: "_forum_notes"
+  transformer: "extract_presentation_type"
+  default: ""
+authors:
+  path: "content"
+  transformer: "format_authors_from_content"
+keywords:
+  path: "content.keywords.value"
+  default: []
+pdf_url:
+  path: "id"
+  transformer: "parse_pdf_link"

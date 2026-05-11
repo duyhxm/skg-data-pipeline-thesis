@@ -1,0 +1,52 @@
+affiliation_extraction:
+  enabled: true
+  model_name: qwen3.6-27b
+  max_retries: 1
+  max_attempts: 3
+  use_guided_decoding: true
+  enable_thinking: false
+  batch_size: 100
+  workers: 8
+  concurrency_batch_size: 25
+affiliation_matching:
+  fuzzy_threshold: 0.85
+  positional_confidence: 0.6
+  positional_min_similarity: 0.5
+  batch_size: 100
+citation_extraction:
+  enabled: true
+  batch_size: 100
+  workers: 50
+  chunk_size: 5
+  max_chunks_per_paper: 30
+  model_name: "qwen3.6-27b"
+  use_guided_decoding: true
+  max_attempts: 3
+citation_matching:
+  enabled: true
+  batch_size: 200
+  internal_venues:
+    neurips:
+      match_keywords:
+        - neurips
+        - nips
+        - advances in neural information processing systems
+        - neural information processing systems
+      match_mode: word_boundary
+  title_weight: 0.7
+  author_weight: 0.3
+  title_min_threshold: 0.75
+  author_min_threshold: 0.3
+  final_score_threshold: 0.85
+  ambiguous_margin: 0.03
+ontology_extraction:
+  enabled: true
+  model_name: "qwen3.6-27b"
+  max_retries: 1
+  max_attempts: 3
+  use_guided_decoding: true
+  enable_thinking: false
+  enable_audit: true
+  batch_size: 100
+  workers: 15
+  concurrency_batch_size: 25

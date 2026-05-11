@@ -1,0 +1,22 @@
+# Ruff configuration for Python 3.10+ projects.
+target-version = "py310"
+line-length = 100
+
+# Enable auto-fixes by default (e.g., remove unused imports when possible).
+fix = true
+
+# Keep Ruff fast by skipping generated/virtual environment artifacts.
+extend-exclude = [
+    ".venv",
+    "__pycache__",
+    "build",
+    "dist",
+]
+
+[lint]
+# Core style/errors + import sorting + bug detection + security + pandas + naming.
+select = ["E", "F", "I", "B", "S", "PD", "N"]
+ignore = ["S101"]
+
+[format]
+quote-style = "double"

@@ -1,0 +1,17 @@
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix skg-neurips: <https://duyhxm.github.io/skg-ontology/neurips#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://example.org/skg/> .
+
+ex:paper_neurips_invalid a skg:ScholarlyWork ;
+    dcterms:title "NeurIPS warning case" ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    skg:hasAuthor ex:author_neurips ;
+    skg-neurips:hasNeuripsTrack ex:not_track .
+
+ex:author_neurips a skg:Person ;
+    schema:name "Alice" .
+
+ex:not_track a skg:Task .

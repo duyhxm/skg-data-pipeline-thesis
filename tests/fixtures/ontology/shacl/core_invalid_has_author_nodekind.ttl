@@ -1,0 +1,10 @@
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://example.org/skg/> .
+
+ex:paper_invalid_author a skg:ScholarlyWork ;
+    dcterms:title "Author nodeKind violation" ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    skg:hasAuthor "Alice" .

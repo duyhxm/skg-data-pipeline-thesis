@@ -1,0 +1,7 @@
+enabled: true
+api_base: "http://localhost:4000"
+api_key_env: "SKG_LLM_API_KEY"
+timeout_seconds: 300.0
+max_retries: 3
+default_temperature: 0.0
+default_max_tokens: 2048

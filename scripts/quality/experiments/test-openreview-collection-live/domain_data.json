@@ -1,0 +1,533 @@
+[
+  {
+    "paper_id": "9b1559863ed8739dafdab03935d5aa842d8e848a470225da1c287a9481e09cf9",
+    "primary_source": "openreview",
+    "source_id": "xXYjxli-2i",
+    "core": {
+      "title": "Optimization-Based Algebraic Multigrid Coarsening Using Reinforcement Learning",
+      "abstract": "Large sparse linear systems of equations are ubiquitous in science and engineering, such as those arising from discretizations of partial differential equations. Algebraic multigrid (AMG) methods are one of the most common methods of solving such linear systems, with an extensive body of underlying mathematical theory. A system of linear equations defines a graph on the set of unknowns and each level of a multigrid solver requires the selection of an appropriate coarse graph along with restriction and interpolation operators that map to and from the coarse representation. The efficiency of the multigrid solver depends critically on this selection and many selection methods have been developed over the years. Recently, it has been demonstrated that it is possible to directly learn the AMG interpolation and restriction operators, given a coarse graph selection. In this paper, we consider the complementary problem of learning to coarsen graphs for a multigrid solver, a necessary step in developing fully learnable AMG methods. We propose a method using a reinforcement learning (RL) agent based on graph neural networks (GNNs), which can learn to perform graph coarsening on small planar training graphs and then be applied to unstructured large planar graphs, assuming bounded node degree. We demonstrate that this method can produce better coarse graphs than existing algorithms, even as the graph size increases and other properties of the graph are varied. We also propose an efficient inference procedure for performing graph coarsening that results in linear time complexity in graph size.",
+      "publication_year": 2021,
+      "venue": {
+        "name": "Neural Information Processing Systems",
+        "track": "conference",
+        "venue_type": "conference"
+      },
+      "authors": [
+        {
+          "author_id": "~Ali_Taghibakhshi1",
+          "name": "Ali Taghibakhshi"
+        },
+        {
+          "author_id": "~Scott_MacLachlan2",
+          "name": "Scott MacLachlan"
+        },
+        {
+          "author_id": "~Luke_Olson1",
+          "name": "Luke Olson"
+        },
+        {
+          "author_id": "~Matthew_West1",
+          "name": "Matthew West"
+        }
+      ],
+      "author_count": 4,
+      "keywords": [
+        "Algebraic Multigrid",
+        "Reinforcement Learning",
+        "Graph Partitioning"
+      ],
+      "primary_source": "openreview",
+      "submission_status": "Accept"
+    },
+    "affiliations": {
+      "extracted_affiliations": {},
+      "author_affiliation_links": [],
+      "extraction_completed_at": null,
+      "extraction_model": null,
+      "raw_references": {}
+    },
+    "source": {
+      "openreview": {
+        "openreview_id": "xXYjxli-2i",
+        "presentation_type": "Poster",
+        "landing_page_url": "https://openreview.net/forum?id=xXYjxli-2i",
+        "pdf_url": "https://openreview.net/pdf?id=xXYjxli-2i"
+      },
+      "arxiv": null,
+      "arxiv_match_details": null,
+      "raw_references": {}
+    },
+    "artifacts": {
+      "pdf": null,
+      "markdown": null,
+      "raw_references": {}
+    },
+    "semantics": {
+      "entities": [],
+      "relationships": [],
+      "cso_topics": [],
+      "raw_references": {}
+    },
+    "citations": {
+      "bibliography": {
+        "extracted_references": [],
+        "reference_count": 0,
+        "extracted_at": null,
+        "extraction_method": null
+      },
+      "resolved_citations": {
+        "resolved_citations": [],
+        "matched_count": 0,
+        "resolved_at": null,
+        "resolution_method": null
+      },
+      "raw_references": {}
+    },
+    "governance": {
+      "state": "METADATA_COLLECTED",
+      "is_valid": true,
+      "qc_issues": [],
+      "qc_checked_at": null,
+      "needs_review": false,
+      "hitl_decision": null
+    },
+    "audit": {
+      "created_at": "2026-04-22T04:39:50.981325Z",
+      "job_id": "test_job_123",
+      "created_by_run_id": "test_run_123",
+      "current_version": 1,
+      "last_updated_at": "2026-04-22T04:39:50.981326Z",
+      "last_updated_by_run_id": "test_run_123"
+    }
+  },
+  {
+    "paper_id": "02bb439ab5e4c934cc1c1dcb696c7eecbbca04a438900c5ef2f1b636952e7440",
+    "primary_source": "openreview",
+    "source_id": "ZVrFO_Uru36",
+    "core": {
+      "title": "Deep inference of latent dynamics with spatio-temporal super-resolution using selective backpropagation through time",
+      "abstract": "Modern neural interfaces allow access to the activity of up to a million neurons within brain circuits. However, bandwidth limits often create a trade-off between greater spatial sampling (more channels or pixels) and the temporal frequency of sampling. Here we demonstrate that it is possible to obtain spatio-temporal super-resolution in neuronal time series by exploiting relationships among neurons, embedded in latent low-dimensional population dynamics. Our novel neural network training strategy, selective backpropagation through time (SBTT), enables learning of deep generative models of latent dynamics from data in which the set of observed variables changes at each time step. The resulting models are able to infer activity for missing samples by combining observations with learned latent dynamics. We test SBTT applied to sequential autoencoders and demonstrate more efficient and higher-fidelity characterization of neural population dynamics in electrophysiological and calcium imaging data. In electrophysiology, SBTT enables accurate inference of neuronal population dynamics with lower interface bandwidths, providing an avenue to significant power savings for implanted neuroelectronic interfaces. In applications to two-photon calcium imaging, SBTT accurately uncovers high-frequency temporal structure underlying neural population activity, substantially outperforming the current state-of-the-art. Finally, we demonstrate that performance could be further improved by using limited, high-bandwidth sampling to pretrain dynamics models, and then using SBTT to adapt these models for sparsely-sampled data.",
+      "publication_year": 2021,
+      "venue": {
+        "name": "Neural Information Processing Systems",
+        "track": "conference",
+        "venue_type": "conference"
+      },
+      "authors": [
+        {
+          "author_id": "~Feng_Zhu8",
+          "name": "Feng Zhu"
+        },
+        {
+          "author_id": "~Andrew_R_Sedler1",
+          "name": "Andrew R Sedler"
+        },
+        {
+          "author_id": "~Harrison_A_Grier1",
+          "name": "Harrison A Grier"
+        },
+        {
+          "author_id": "~Nauman_Ahad1",
+          "name": "Nauman Ahad"
+        },
+        {
+          "author_id": "~Mark_A._Davenport1",
+          "name": "Mark A. Davenport"
+        },
+        {
+          "author_id": "~Matthew_Kaufman1",
+          "name": "Matthew Kaufman"
+        },
+        {
+          "author_id": "~Andrea_Giovannucci1",
+          "name": "Andrea Giovannucci"
+        },
+        {
+          "author_id": "~Chethan_Pandarinath1",
+          "name": "Chethan Pandarinath"
+        }
+      ],
+      "author_count": 8,
+      "keywords": [
+        "Computational neuroscience",
+        "Systems neuroscience",
+        "Neural population dynamics",
+        "intermittent sampling",
+        "Electrophysiology",
+        "Calcium imaging",
+        "Brain-computer interfaces",
+        "Neuroscience",
+        "Neuroprosthetics",
+        "Neural coding",
+        "Motor control",
+        "Sequential autoencoders"
+      ],
+      "primary_source": "openreview",
+      "submission_status": "Accept"
+    },
+    "affiliations": {
+      "extracted_affiliations": {},
+      "author_affiliation_links": [],
+      "extraction_completed_at": null,
+      "extraction_model": null,
+      "raw_references": {}
+    },
+    "source": {
+      "openreview": {
+        "openreview_id": "ZVrFO_Uru36",
+        "presentation_type": "Poster",
+        "landing_page_url": "https://openreview.net/forum?id=ZVrFO_Uru36",
+        "pdf_url": "https://openreview.net/pdf?id=ZVrFO_Uru36"
+      },
+      "arxiv": null,
+      "arxiv_match_details": null,
+      "raw_references": {}
+    },
+    "artifacts": {
+      "pdf": null,
+      "markdown": null,
+      "raw_references": {}
+    },
+    "semantics": {
+      "entities": [],
+      "relationships": [],
+      "cso_topics": [],
+      "raw_references": {}
+    },
+    "citations": {
+      "bibliography": {
+        "extracted_references": [],
+        "reference_count": 0,
+        "extracted_at": null,
+        "extraction_method": null
+      },
+      "resolved_citations": {
+        "resolved_citations": [],
+        "matched_count": 0,
+        "resolved_at": null,
+        "resolution_method": null
+      },
+      "raw_references": {}
+    },
+    "governance": {
+      "state": "METADATA_COLLECTED",
+      "is_valid": true,
+      "qc_issues": [],
+      "qc_checked_at": null,
+      "needs_review": false,
+      "hitl_decision": null
+    },
+    "audit": {
+      "created_at": "2026-04-22T04:39:52.107815Z",
+      "job_id": "test_job_123",
+      "created_by_run_id": "test_run_123",
+      "current_version": 1,
+      "last_updated_at": "2026-04-22T04:39:52.107816Z",
+      "last_updated_by_run_id": "test_run_123"
+    }
+  },
+  {
+    "paper_id": "c49019cce4dd14514ff1c4d90eca6caabae390424fc3ba66142e478571459c31",
+    "primary_source": "openreview",
+    "source_id": "DGA8XbJ8FVd",
+    "core": {
+      "title": "Skipping the Frame-Level: Event-Based Piano Transcription With Neural Semi-CRFs",
+      "abstract": "Piano transcription systems are typically optimized to estimate pitch activity at each frame of audio. They are often followed by carefully designed heuristics and post-processing algorithms to estimate note events from the frame-level predictions. Recent methods have also framed piano transcription as a multi-task learning problem, where the activation of different stages of a note event are estimated independently. These practices are not well aligned with the desired outcome of the task, which is the specification of note intervals as holistic events, rather than the aggregation of disjoint observations. In this work, we propose a novel formulation of piano transcription, which is optimized to directly predict note events. Our method is based on Semi-Markov Conditional Random Fields (semi-CRF), which produce scores for intervals rather than individual frames. When formulating piano transcription in this way, we eliminate the need to rely on disjoint frame-level estimates for different stages of a note event. We conduct experiments on the MAESTRO dataset and demonstrate that the proposed model surpasses the current state-of-the-art for piano transcription. Our results suggest that the semi-CRF output layer, while still quadratic in complexity, is a simple, fast and well-performing solution for event-based prediction, and may lead to similar success in other areas which currently rely on frame-level estimates.",
+      "publication_year": 2021,
+      "venue": {
+        "name": "Neural Information Processing Systems",
+        "track": "conference",
+        "venue_type": "conference"
+      },
+      "authors": [
+        {
+          "author_id": "~Yujia_Yan1",
+          "name": "Yujia Yan"
+        },
+        {
+          "author_id": "~Frank_Cwitkowitz1",
+          "name": "Frank Cwitkowitz"
+        },
+        {
+          "author_id": "~Zhiyao_Duan1",
+          "name": "Zhiyao Duan"
+        }
+      ],
+      "author_count": 3,
+      "keywords": [
+        "Music",
+        "Audio",
+        "Piano Transcrition",
+        "Music Transcription",
+        "Semi-Markov",
+        "CRFs",
+        "Sound Event Detection",
+        "Music Information Retrieval"
+      ],
+      "primary_source": "openreview",
+      "submission_status": "Accept"
+    },
+    "affiliations": {
+      "extracted_affiliations": {},
+      "author_affiliation_links": [],
+      "extraction_completed_at": null,
+      "extraction_model": null,
+      "raw_references": {}
+    },
+    "source": {
+      "openreview": {
+        "openreview_id": "DGA8XbJ8FVd",
+        "presentation_type": "Poster",
+        "landing_page_url": "https://openreview.net/forum?id=DGA8XbJ8FVd",
+        "pdf_url": "https://openreview.net/pdf?id=DGA8XbJ8FVd"
+      },
+      "arxiv": null,
+      "arxiv_match_details": null,
+      "raw_references": {}
+    },
+    "artifacts": {
+      "pdf": null,
+      "markdown": null,
+      "raw_references": {}
+    },
+    "semantics": {
+      "entities": [],
+      "relationships": [],
+      "cso_topics": [],
+      "raw_references": {}
+    },
+    "citations": {
+      "bibliography": {
+        "extracted_references": [],
+        "reference_count": 0,
+        "extracted_at": null,
+        "extraction_method": null
+      },
+      "resolved_citations": {
+        "resolved_citations": [],
+        "matched_count": 0,
+        "resolved_at": null,
+        "resolution_method": null
+      },
+      "raw_references": {}
+    },
+    "governance": {
+      "state": "METADATA_COLLECTED",
+      "is_valid": true,
+      "qc_issues": [],
+      "qc_checked_at": null,
+      "needs_review": false,
+      "hitl_decision": null
+    },
+    "audit": {
+      "created_at": "2026-04-22T04:39:52.927187Z",
+      "job_id": "test_job_123",
+      "created_by_run_id": "test_run_123",
+      "current_version": 1,
+      "last_updated_at": "2026-04-22T04:39:52.927187Z",
+      "last_updated_by_run_id": "test_run_123"
+    }
+  },
+  {
+    "paper_id": "3b832922b0ab37cd522bf54d23e1997ad9f37720c21fd9e9c3a14b2680fa23f9",
+    "primary_source": "openreview",
+    "source_id": "O-fOgeI_D-B",
+    "core": {
+      "title": "Active Learning of Convex Halfspaces on Graphs",
+      "abstract": "We systematically study the query complexity of learning geodesically convex halfspaces on graphs. Geodesic convexity is a natural generalisation of Euclidean convexity and allows the definition of convex sets and halfspaces on graphs. We prove an upper bound on the query complexity linear in the treewidth and the minimum hull set size but only logarithmic in the diameter. We show tight lower bounds along well-established separation axioms and identify the Radon number as a central parameter of the query complexity and the VC dimension. While previous bounds typically depend on the cut size of the labelling, all parameters in our bounds can be computed from the unlabelled graph. We provide evidence that ground-truth communities in real-world graphs are often convex and empirically compare our proposed approach with other active learning algorithms.",
+      "publication_year": 2021,
+      "venue": {
+        "name": "Neural Information Processing Systems",
+        "track": "conference",
+        "venue_type": "conference"
+      },
+      "authors": [
+        {
+          "author_id": "~Maximilian_Thiessen1",
+          "name": "Maximilian Thiessen"
+        },
+        {
+          "author_id": "~Thomas_Gärtner2",
+          "name": "Thomas Gärtner"
+        }
+      ],
+      "author_count": 2,
+      "keywords": [
+        "active learning",
+        "learning theory",
+        "semi-supervised learning",
+        "transduction",
+        "vertex classification",
+        "graphs",
+        "convexity theory",
+        "geodesic convexity",
+        "shortest paths",
+        "halfspaces",
+        "query complexity"
+      ],
+      "primary_source": "openreview",
+      "submission_status": "Accept"
+    },
+    "affiliations": {
+      "extracted_affiliations": {},
+      "author_affiliation_links": [],
+      "extraction_completed_at": null,
+      "extraction_model": null,
+      "raw_references": {}
+    },
+    "source": {
+      "openreview": {
+        "openreview_id": "O-fOgeI_D-B",
+        "presentation_type": "Poster",
+        "landing_page_url": "https://openreview.net/forum?id=O-fOgeI_D-B",
+        "pdf_url": "https://openreview.net/pdf?id=O-fOgeI_D-B"
+      },
+      "arxiv": null,
+      "arxiv_match_details": null,
+      "raw_references": {}
+    },
+    "artifacts": {
+      "pdf": null,
+      "markdown": null,
+      "raw_references": {}
+    },
+    "semantics": {
+      "entities": [],
+      "relationships": [],
+      "cso_topics": [],
+      "raw_references": {}
+    },
+    "citations": {
+      "bibliography": {
+        "extracted_references": [],
+        "reference_count": 0,
+        "extracted_at": null,
+        "extraction_method": null
+      },
+      "resolved_citations": {
+        "resolved_citations": [],
+        "matched_count": 0,
+        "resolved_at": null,
+        "resolution_method": null
+      },
+      "raw_references": {}
+    },
+    "governance": {
+      "state": "METADATA_COLLECTED",
+      "is_valid": true,
+      "qc_issues": [],
+      "qc_checked_at": null,
+      "needs_review": false,
+      "hitl_decision": null
+    },
+    "audit": {
+      "created_at": "2026-04-22T04:39:53.740010Z",
+      "job_id": "test_job_123",
+      "created_by_run_id": "test_run_123",
+      "current_version": 1,
+      "last_updated_at": "2026-04-22T04:39:53.740011Z",
+      "last_updated_by_run_id": "test_run_123"
+    }
+  },
+  {
+    "paper_id": "c841215854cc94ec748d9d68611778618ffbfeff961e8d704b0a7206f6bdfd3e",
+    "primary_source": "openreview",
+    "source_id": "kBrHzFtwdp",
+    "core": {
+      "title": "Nested Variational Inference",
+      "abstract": "We develop nested variational inference (NVI), a family of methods that learn proposals for nested importance samplers by minimizing an forward or reverse KL divergence at each level of nesting. NVI is applicable to many commonly-used importance sampling strategies and provides a mechanism for learning intermediate densities, which can serve as heuristics to guide the sampler. Our experiments apply NVI to (a) sample from a multimodal distribution using a learned annealing path (b) learn heuristics that approximate the likelihood of future observations in a hidden Markov model and (c) to perform amortized inference in hierarchical deep generative models. We observe that optimizing nested objectives leads to improved sample quality in terms of log average weight and effective sample size.",
+      "publication_year": 2021,
+      "venue": {
+        "name": "Neural Information Processing Systems",
+        "track": "conference",
+        "venue_type": "conference"
+      },
+      "authors": [
+        {
+          "author_id": "~Heiko_Zimmermann1",
+          "name": "Heiko Zimmermann"
+        },
+        {
+          "author_id": "~Hao_Wu3",
+          "name": "Hao Wu"
+        },
+        {
+          "author_id": "~Babak_Esmaeili2",
+          "name": "Babak Esmaeili"
+        },
+        {
+          "author_id": "~Jan-Willem_van_de_Meent1",
+          "name": "Jan-Willem van de Meent"
+        }
+      ],
+      "author_count": 4,
+      "keywords": [
+        "Variational Inference",
+        "Importance Sampling",
+        "Monte Carlo methods"
+      ],
+      "primary_source": "openreview",
+      "submission_status": "Accept"
+    },
+    "affiliations": {
+      "extracted_affiliations": {},
+      "author_affiliation_links": [],
+      "extraction_completed_at": null,
+      "extraction_model": null,
+      "raw_references": {}
+    },
+    "source": {
+      "openreview": {
+        "openreview_id": "kBrHzFtwdp",
+        "presentation_type": "Poster",
+        "landing_page_url": "https://openreview.net/forum?id=kBrHzFtwdp",
+        "pdf_url": "https://openreview.net/pdf?id=kBrHzFtwdp"
+      },
+      "arxiv": null,
+      "arxiv_match_details": null,
+      "raw_references": {}
+    },
+    "artifacts": {
+      "pdf": null,
+      "markdown": null,
+      "raw_references": {}
+    },
+    "semantics": {
+      "entities": [],
+      "relationships": [],
+      "cso_topics": [],
+      "raw_references": {}
+    },
+    "citations": {
+      "bibliography": {
+        "extracted_references": [],
+        "reference_count": 0,
+        "extracted_at": null,
+        "extraction_method": null
+      },
+      "resolved_citations": {
+        "resolved_citations": [],
+        "matched_count": 0,
+        "resolved_at": null,
+        "resolution_method": null
+      },
+      "raw_references": {}
+    },
+    "governance": {
+      "state": "METADATA_COLLECTED",
+      "is_valid": true,
+      "qc_issues": [],
+      "qc_checked_at": null,
+      "needs_review": false,
+      "hitl_decision": null
+    },
+    "audit": {
+      "created_at": "2026-04-22T04:39:54.770606Z",
+      "job_id": "test_job_123",
+      "created_by_run_id": "test_run_123",
+      "current_version": 1,
+      "last_updated_at": "2026-04-22T04:39:54.770606Z",
+      "last_updated_by_run_id": "test_run_123"
+    }
+  }
+]

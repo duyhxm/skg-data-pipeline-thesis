@@ -1,0 +1,19 @@
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://example.org/skg/> .
+
+ex:paper_author_aff_ok a skg:ScholarlyWork ;
+    dcterms:title "RDF-star author affiliation valid" ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    skg:hasAuthor ex:author_ok .
+
+ex:author_ok a skg:Person ;
+    schema:name "Alice" .
+
+ex:org_ok a skg:Organization ;
+    schema:name "Example Lab" .
+
+<< ex:paper_author_aff_ok skg:hasAuthor ex:author_ok >>
+    skg:affiliatedWith ex:org_ok .

@@ -1,0 +1,21 @@
+enabled: true
+transport: library
+timeouts:
+  connect_seconds: 2.5
+retry:
+  max_retries: 3
+rate_limit:
+  mode: token_bucket
+  requests_per_minute: 200
+concurrency:
+  max_inflight: 3
+auth:
+  secret_refs:
+    username: openreview.username
+    password: openreview.password
+operations:
+  list_notes:
+    retry:
+      max_retries: 3
+    rate_limit:
+      requests_per_minute: 200

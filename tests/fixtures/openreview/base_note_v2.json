@@ -1,0 +1,87 @@
+{
+  "id": "cLga8GStdk",
+  "forum": "cLga8GStdk",
+  "content": {
+    "title": {
+      "value": "LINGOLY: A Benchmark of Olympiad-Level Linguistic Reasoning Puzzles in Low Resource and Extinct Languages"
+    },
+    "authors": {
+      "value": [
+        "Andrew Michael Bean",
+        "Simeon Hellsten",
+        "Harry Mayne",
+        "Jabez Magomere",
+        "Ethan A Chi",
+        "Ryan Andrew Chi",
+        "Scott A. Hale",
+        "Hannah Rose Kirk"
+      ]
+    },
+    "authorids": {
+      "value": [
+        "~Andrew_Michael_Bean1",
+        "~Simeon_Hellsten1",
+        "~Harry_Mayne1",
+        "~Jabez_Magomere1",
+        "~Ethan_A_Chi1",
+        "~Ryan_Andrew_Chi1",
+        "~Scott_A._Hale1",
+        "~Hannah_Rose_Kirk1"
+      ]
+    },
+    "keywords": {
+      "value": [
+        "reasoning",
+        "language models",
+        "benchmark",
+        "linguistics"
+      ]
+    },
+    "TLDR": {
+      "value": "We introduce a difficult reasoning benchmark for language models based on linguistic olympiad problems."
+    },
+    "abstract": {
+      "value": "In this paper, we present the LingOly benchmark, a novel benchmark for advanced reasoning abilities in large language models. Using challenging Linguistic Olympiad puzzles, we evaluate (i) capabilities for in-context identification and generalisation of linguistic patterns in very low-resource or extinct languages, and (ii) abilities to follow complex task instructions. The LingOly benchmark covers more than 90 mostly low-resource languages, minimising issues of data contamination, and contains 1,133 problems across 6 formats and 5 levels of human difficulty. We assess performance with both direct accuracy and comparison to a no-context baseline to penalise memorisation. Scores from 11 state-of-the-art LLMs demonstrate the benchmark to be challenging, and models perform poorly on the higher difficulty problems. On harder problems, even the top model only achieved 38.7% accuracy, a 24.7% improvement over the no-context baseline. Large closed models typically outperform open models, and in general, the higher resource the language, the better the scores. These results indicate, in absence of memorisation, true multi-step out-of-domain reasoning remains a challenge for current language models."
+    },
+    "supplementary_material": {
+      "value": "/attachment/c0ef9c8d638fbff03d3b493e3a18bd2a3e0c5297.pdf"
+    },
+    "venue": {
+      "value": "NeurIPS 2024 Track Datasets and Benchmarks Oral"
+    },
+    "venueid": {
+      "value": "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track"
+    },
+    "pdf": {
+      "value": "/pdf/fd0fa185e8ba58deb9d9724f5d3e3202dfe21875.pdf"
+    },
+    "_bibtex": {
+      "value": "@inproceedings{\nbean2024lingoly,\ntitle={{LINGOLY}: A Benchmark of Olympiad-Level Linguistic Reasoning Puzzles in Low Resource and Extinct Languages},\nauthor={Andrew Michael Bean and Simeon Hellsten and Harry Mayne and Jabez Magomere and Ethan A Chi and Ryan Andrew Chi and Scott A. Hale and Hannah Rose Kirk},\nbooktitle={The Thirty-eight Conference on Neural Information Processing Systems Datasets and Benchmarks Track},\nyear={2024},\nurl={https://openreview.net/forum?id=cLga8GStdk}\n}"
+    },
+    "paperhash": {
+      "value": "bean|lingoly_a_benchmark_of_olympiadlevel_linguistic_reasoning_puzzles_in_low_resource_and_extinct_languages"
+    }
+  },
+  "invitations": [
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Submission",
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Post_Submission",
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Supplementary_Material",
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/-/Edit",
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/-/Camera_Ready_Revision"
+  ],
+  "cdate": 1717064282319,
+  "pdate": 1727347177765,
+  "odate": 1731500249025,
+  "mdate": 1731500249038,
+  "signatures": [
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+  ],
+  "writers": [
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track",
+    "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track/Submission2457/Authors"
+  ],
+  "readers": [
+    "everyone"
+  ],
+  "license": "CC BY-NC 4.0"
+}

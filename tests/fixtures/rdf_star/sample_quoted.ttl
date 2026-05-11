@@ -1,0 +1,11 @@
+@prefix ex: <http://example.org/skg/> .
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:author_alice schema:affiliation ex:org_ou .
+<< ex:author_alice schema:affiliation ex:org_ou >> skg:confidenceScore "0.98"^^xsd:decimal .
+<< ex:author_alice schema:affiliation ex:org_ou >> skg:sourceSystem "grobid" .
+
+ex:paper_p1 skg:cites ex:paper_p2 .
+<< ex:paper_p1 skg:cites ex:paper_p2 >> skg:confidenceScore "0.91"^^xsd:decimal .

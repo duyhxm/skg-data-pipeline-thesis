@@ -1,0 +1,53 @@
+stages:
+  quality_gate:
+    enabled: true
+    quality_assurance:
+      batch_size: 500
+      rules:
+        INT_REQ_TITLE:
+          enabled: true
+          severity: "ERROR"
+        INT_REQ_ABSTRACT:
+          enabled: true
+          severity: "WARNING"
+        INT_REQ_AUTHORS:
+          enabled: true
+          severity: "ERROR"
+        SCH_DOM_SUBMISSION_STATUS:
+          enabled: true
+          severity: "ERROR"
+        SCH_RNG_DATE:
+          enabled: true
+          severity: "WARNING"
+        SCH_CARD_AUTHOR_COUNT:
+          enabled: true
+          severity: "WARNING"
+        CON_SAN_MOJIBAKE:
+          enabled: true
+          severity: "WARNING"
+          error_threshold: 0.60
+        CON_SAN_SPECIAL_CHAR:
+          enabled: true
+          severity: "WARNING"
+          error_threshold: 0.70
+          allowed_cf_chars:
+            - "\u2009"
+            - "\u00A0"
+        CON_SAN_CONFUSABLE:
+          enabled: true
+          severity: "WARNING"
+          error_threshold: 0.70
+          exclude_fields:
+            - "authors"
+        CON_STD_LANG_EN:
+          enabled: false
+          severity: "ERROR"
+          model: "full"
+          min_en_score_warning: 0.70
+          min_en_score_error: 0.50
+        CNS_IDR_INTERNAL_DUP:
+          enabled: true
+          severity: "ERROR"
+        CNS_IDR_EXTERNAL_DUP:
+          enabled: true
+          severity: "ERROR"

@@ -1,0 +1,29 @@
+profile_id: benchmark_arxiv
+description: Benchmark-focused ingest trial profile for arXiv enrichment comparisons.
+module_plan_defaults:
+  metadata_collect: true
+  arxiv_enrich: true
+  pdf_discovery: false
+  pdf_download: false
+  pdf_to_markdown: false
+  markdown_quality_check: false
+source_request_defaults:
+  source_name: openreview
+  year: 2024
+  track: Workshop
+  fetch_config:
+    use_seeded_data: false
+    api_version_default: v2
+    fetch_forum_notes: false
+    venue_id: NeurIPS.cc/2024/Workshop/SciForDL
+allowed_run_overrides:
+  - source_request.year
+  - source_request.track
+  - source_request.fetch_config.venue_id
+  - source_request.fetch_config.fetch_forum_notes
+  - module_plan.arxiv_enrich
+tracking_tags:
+  - ingest
+  - trial
+  - benchmark
+  - arxiv

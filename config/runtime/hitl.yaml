@@ -1,0 +1,10 @@
+profiles:
+  dev:
+    workspace_root: data/pipeline/hitl
+    dataset_key: dev_local
+  staging:
+    workspace_root: data/pipeline/hitl
+    dataset_key: staging_cluster_a
+  prod:
+    workspace_root: data/pipeline/hitl
+    dataset_key: prod_neurips

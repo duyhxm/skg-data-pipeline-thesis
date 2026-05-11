@@ -1,0 +1,19 @@
+arxiv_enrichment:
+  enabled: true
+  max_paper_retries: 3
+  batch_size: 100
+  limit: null
+  matching:
+    title_weight: 0.7
+    author_weight: 0.3
+    title_min_threshold: 0.6
+    author_min_threshold: 0.5
+    final_score_threshold: 0.6
+    early_stop_threshold: 0.85
+    ambiguous_margin: 0.03
+cso_enrichment:
+  enabled: true
+  batch_size: 100
+  limit: null
+  workers: 4
+  max_paper_retries: 3

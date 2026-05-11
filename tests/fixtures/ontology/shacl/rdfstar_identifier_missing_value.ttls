@@ -1,0 +1,19 @@
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://example.org/skg/> .
+
+ex:paper_missing_identifier_value a skg:ScholarlyWork ;
+    dcterms:title "Identifier missing value" ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    skg:hasAuthor ex:author1 ;
+    skg:hasIdentifier ex:doi_scheme .
+
+ex:author1 a skg:Person ;
+    schema:name "Alice" .
+
+ex:doi_scheme a skg:IdentifierScheme .
+
+# Explicit fail fixture:
+# hasIdentifier edge exists but hasIdentifierValue annotation is missing.

@@ -1,0 +1,30 @@
+@prefix skg: <https://duyhxm.github.io/skg-ontology/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://example.org/skg/> .
+
+ex:paper_canonical_valid a skg:ScholarlyWork ;
+    dcterms:title "Canonical identifier valid" ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    skg:hasAuthor ex:author1 ;
+    skg:hasIdentifier ex:doi_scheme, ex:arxiv_scheme ;
+    skg:hasCanonicalIdentifier ex:doi_scheme ;
+    skg:hasSourceTopic ex:topic1 .
+
+ex:author1 a skg:Person ;
+    schema:name "Alice" .
+
+ex:doi_scheme a skg:IdentifierScheme .
+ex:arxiv_scheme a skg:IdentifierScheme .
+ex:topic1 a skg:SourceTopic .
+
+<< ex:paper_canonical_valid skg:hasIdentifier ex:doi_scheme >>
+    skg:hasIdentifierValue "10.1000/example" .
+
+<< ex:paper_canonical_valid skg:hasIdentifier ex:arxiv_scheme >>
+    skg:hasIdentifierValue "2501.00001" .
+
+<< ex:paper_canonical_valid skg:hasSourceTopic ex:topic1 >>
+    skg:sourceSystem "arxiv_api" ;
+    skg:confidenceScore "0.90"^^xsd:decimal .

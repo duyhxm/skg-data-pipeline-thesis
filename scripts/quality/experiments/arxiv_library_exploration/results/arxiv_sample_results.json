@@ -1,0 +1,357 @@
+{
+  "timestamp": "2026-04-20T16:56:44.822686",
+  "samples": {
+    "detailed_samples": {
+      "Attention paper": {
+        "description": "Attention paper",
+        "query": "title:\"attention is all you need\"",
+        "count": 3,
+        "papers": [
+          {
+            "entry_id": "http://arxiv.org/abs/1706.03762v7",
+            "title": "Attention Is All You Need",
+            "authors": [
+              {
+                "name": "Ashish Vaswani",
+                "full_name": "Ashish Vaswani"
+              },
+              {
+                "name": "Noam Shazeer",
+                "full_name": "Noam Shazeer"
+              },
+              {
+                "name": "Niki Parmar",
+                "full_name": "Niki Parmar"
+              },
+              {
+                "name": "Jakob Uszkoreit",
+                "full_name": "Jakob Uszkoreit"
+              },
+              {
+                "name": "Llion Jones",
+                "full_name": "Llion Jones"
+              },
+              {
+                "name": "Aidan N. Gomez",
+                "full_name": "Aidan N. Gomez"
+              },
+              {
+                "name": "Lukasz Kaiser",
+                "full_name": "Lukasz Kaiser"
+              },
+              {
+                "name": "Illia Polosukhin",
+                "full_name": "Illia Polosukhin"
+              }
+            ],
+            "summary": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer...",
+            "updated": "2023-08-02 00:41:18+00:00",
+            "published": "2017-06-12 17:57:34+00:00",
+            "pdf_url": "https://arxiv.org/pdf/1706.03762v7",
+            "categories": [
+              "cs.CL",
+              "cs.LG"
+            ],
+            "primary_category": "cs.CL",
+            "doi": null,
+            "journal_ref": null,
+            "comment": "15 pages, 5 figures"
+          },
+          {
+            "entry_id": "http://arxiv.org/abs/2104.04692v3",
+            "title": "Not All Attention Is All You Need",
+            "authors": [
+              {
+                "name": "Hongqiu Wu",
+                "full_name": "Hongqiu Wu"
+              },
+              {
+                "name": "Hai Zhao",
+                "full_name": "Hai Zhao"
+              },
+              {
+                "name": "Min Zhang",
+                "full_name": "Min Zhang"
+              }
+            ],
+            "summary": "Beyond the success story of pre-trained language models (PrLMs) in recent natural language processing, they are susceptible to over-fitting due to unusual large model size. To this end, dropout serves as a therapy. However, existing methods like random-based, knowledge-based and search-based dropout...",
+            "updated": "2021-06-01 03:09:39+00:00",
+            "published": "2021-04-10 06:24:52+00:00",
+            "pdf_url": "https://arxiv.org/pdf/2104.04692v3",
+            "categories": [
+              "cs.CL"
+            ],
+            "primary_category": "cs.CL",
+            "doi": null,
+            "journal_ref": null,
+            "comment": null
+          },
+          {
+            "entry_id": "http://arxiv.org/abs/2501.06425v7",
+            "title": "Tensor Product Attention Is All You Need",
+            "authors": [
+              {
+                "name": "Yifan Zhang",
+                "full_name": "Yifan Zhang"
+              },
+              {
+                "name": "Yifeng Liu",
+                "full_name": "Yifeng Liu"
+              },
+              {
+                "name": "Huizhuo Yuan",
+                "full_name": "Huizhuo Yuan"
+              },
+              {
+                "name": "Zhen Qin",
+                "full_name": "Zhen Qin"
+              },
+              {
+                "name": "Yang Yuan",
+                "full_name": "Yang Yuan"
+              },
+              {
+                "name": "Quanquan Gu",
+                "full_name": "Quanquan Gu"
+              },
+              {
+                "name": "Andrew Chi-Chih Yao",
+                "full_name": "Andrew Chi-Chih Yao"
+              }
+            ],
+            "summary": "Scaling language models to handle longer input sequences typically necessitates large key-value (KV) caches, resulting in substantial memory overhead during inference. In this paper, we propose Tensor Product Attention (TPA), a novel attention mechanism that uses tensor decompositions to represent q...",
+            "updated": "2026-01-11 23:01:33+00:00",
+            "published": "2025-01-11 03:37:10+00:00",
+            "pdf_url": "https://arxiv.org/pdf/2501.06425v7",
+            "categories": [
+              "cs.CL",
+              "cs.AI",
+              "cs.LG"
+            ],
+            "primary_category": "cs.CL",
+            "doi": null,
+            "journal_ref": null,
+            "comment": "Published in NeurIPS 2025 (Spotlight); Project Page: https://github.com/tensorgi/TPA"
+          }
+        ]
+      },
+      "Vaswani papers": {
+        "description": "Vaswani papers",
+        "query": "author:\"Vaswani\"",
+        "count": 3,
+        "papers": [
+          {
+            "entry_id": "http://arxiv.org/abs/1702.03070v3",
+            "title": "PCA in Data-Dependent Noise (Correlated-PCA): Nearly Optimal Finite Sample Guarantees",
+            "authors": [
+              {
+                "name": "Namrata Vaswani",
+                "full_name": "Namrata Vaswani"
+              },
+              {
+                "name": "Praneeth Narayanamurthy",
+                "full_name": "Praneeth Narayanamurthy"
+              }
+            ],
+            "summary": "We study Principal Component Analysis (PCA) in a setting where a part of the corrupting noise is data-dependent and, as a result, the noise and the true data are correlated. Under a bounded-ness assumption on the true data and the noise, and a simple assumption on data-noise correlation, we obtain a...",
+            "updated": "2017-10-31 15:34:50+00:00",
+            "published": "2017-02-10 05:35:36+00:00",
+            "pdf_url": "https://arxiv.org/pdf/1702.03070v3",
+            "categories": [
+              "cs.IT",
+              "stat.ML"
+            ],
+            "primary_category": "cs.IT",
+            "doi": null,
+            "journal_ref": null,
+            "comment": "made significant changes to paper. The completed new version is available at https://arxiv.org/abs/1709.06255"
+          },
+          {
+            "entry_id": "http://arxiv.org/abs/2411.12042v2",
+            "title": "Fast Convergence of Softmax Policy Mirror Ascent",
+            "authors": [
+              {
+                "name": "Reza Asad",
+                "full_name": "Reza Asad"
+              },
+              {
+                "name": "Reza Babanezhad",
+                "full_name": "Reza Babanezhad"
+              },
+              {
+                "name": "Issam Laradji",
+                "full_name": "Issam Laradji"
+              },
+              {
+                "name": "Nicolas Le Roux",
+                "full_name": "Nicolas Le Roux"
+              },
+              {
+                "name": "Sharan Vaswani",
+                "full_name": "Sharan Vaswani"
+              }
+            ],
+            "summary": "Natural policy gradient (NPG) is a common policy optimization algorithm and can be viewed as mirror ascent in the space of probabilities. Recently, Vaswani et al. [2021] introduced a policy gradient method that corresponds to mirror ascent in the dual space of logits. We refine this algorithm, remov...",
+            "updated": "2025-05-30 01:46:35+00:00",
+            "published": "2024-11-18 20:27:13+00:00",
+            "pdf_url": "https://arxiv.org/pdf/2411.12042v2",
+            "categories": [
+              "cs.LG",
+              "cs.AI",
+              "cs.RO"
+            ],
+            "primary_category": "cs.LG",
+            "doi": null,
+            "journal_ref": null,
+            "comment": "AISTATS 2025"
+          },
+          {
+            "entry_id": "http://arxiv.org/abs/hep-ex/0202036v4",
+            "title": "This paper has been withdrawn by the author(s)",
+            "authors": [
+              {
+                "name": "A. Rosowsky",
+                "full_name": "A. Rosowsky"
+              }
+            ],
+            "summary": "This paper has been withdrawn by the author(s)",
+            "updated": "2002-06-05 11:40:57+00:00",
+            "published": "2002-02-20 15:21:36+00:00",
+            "pdf_url": "https://arxiv.org/pdf/hep-ex/0202036v4",
+            "categories": [
+              "hep-ex"
+            ],
+            "primary_category": "hep-ex",
+            "doi": null,
+            "journal_ref": null,
+            "comment": "This paper has been withdrawn by the author(s)"
+          }
+        ]
+      },
+      "CS.LG 2023": {
+        "description": "CS.LG 2023",
+        "query": "cat:cs.LG AND submittedDate:[202301010000 TO 202312312359]",
+        "count": 3,
+        "papers": [
+          {
+            "entry_id": "http://arxiv.org/abs/2312.11138v1",
+            "title": "Rapid Open-World Adaptation by Adaptation Principles Learning",
+            "authors": [
+              {
+                "name": "Cheng Xue",
+                "full_name": "Cheng Xue"
+              },
+              {
+                "name": "Ekaterina Nikonova",
+                "full_name": "Ekaterina Nikonova"
+              },
+              {
+                "name": "Peng Zhang",
+                "full_name": "Peng Zhang"
+              },
+              {
+                "name": "Jochen Renz",
+                "full_name": "Jochen Renz"
+              }
+            ],
+            "summary": "Novelty adaptation is the ability of an intelligent agent to adjust its behavior in response to changes in its environment. This is an important characteristic of intelligent agents, as it allows them to continue to function effectively in novel or unexpected situations, but still stands as a critic...",
+            "updated": "2023-12-18 12:30:30+00:00",
+            "published": "2023-12-18 12:30:30+00:00",
+            "pdf_url": "https://arxiv.org/pdf/2312.11138v1",
+            "categories": [
+              "cs.AI",
+              "cs.LG"
+            ],
+            "primary_category": "cs.AI",
+            "doi": null,
+            "journal_ref": null,
+            "comment": null
+          },
+          {
+            "entry_id": "http://arxiv.org/abs/2312.10185v1",
+            "title": "Student as an Inherent Denoiser of Noisy Teacher",
+            "authors": [
+              {
+                "name": "Jiachen Zhao",
+                "full_name": "Jiachen Zhao"
+              }
+            ],
+            "summary": "Knowledge distillation (KD) has been widely employed to transfer knowledge from a large language model (LLM) to a specialized model in low-data regimes through pseudo label learning. However, pseudo labels generated by teacher models are usually noisy and may influence KD performance. This study del...",
+            "updated": "2023-12-15 20:21:45+00:00",
+            "published": "2023-12-15 20:21:45+00:00",
+            "pdf_url": "https://arxiv.org/pdf/2312.10185v1",
+            "categories": [
+              "cs.LG",
+              "cs.CL"
+            ],
+            "primary_category": "cs.LG",
+            "doi": null,
+            "journal_ref": null,
+            "comment": "The Third NeurIPS Workshop on Efficient Natural Language and Speech Processing"
+          },
+          {
+            "entry_id": "http://arxiv.org/abs/2312.10188v1",
+            "title": "WordScape: a Pipeline to extract multilingual, visually rich Documents with Layout Annotations from Web Crawl Data",
+            "authors": [
+              {
+                "name": "Maurice Weber",
+                "full_name": "Maurice Weber"
+              },
+              {
+                "name": "Carlo Siebenschuh",
+                "full_name": "Carlo Siebenschuh"
+              },
+              {
+                "name": "Rory Butler",
+                "full_name": "Rory Butler"
+              },
+              {
+                "name": "Anton Alexandrov",
+                "full_name": "Anton Alexandrov"
+              },
+              {
+                "name": "Valdemar Thanner",
+                "full_name": "Valdemar Thanner"
+              },
+              {
+                "name": "Georgios Tsolakis",
+                "full_name": "Georgios Tsolakis"
+              },
+              {
+                "name": "Haris Jabbar",
+                "full_name": "Haris Jabbar"
+              },
+              {
+                "name": "Ian Foster",
+                "full_name": "Ian Foster"
+              },
+              {
+                "name": "Bo Li",
+                "full_name": "Bo Li"
+              },
+              {
+                "name": "Rick Stevens",
+                "full_name": "Rick Stevens"
+              },
+              {
+                "name": "Ce Zhang",
+                "full_name": "Ce Zhang"
+              }
+            ],
+            "summary": "We introduce WordScape, a novel pipeline for the creation of cross-disciplinary, multilingual corpora comprising millions of pages with annotations for document layout detection. Relating visual and textual items on document pages has gained further significance with the advent of multimodal models....",
+            "updated": "2023-12-15 20:28:31+00:00",
+            "published": "2023-12-15 20:28:31+00:00",
+            "pdf_url": "https://arxiv.org/pdf/2312.10188v1",
+            "categories": [
+              "cs.LG"
+            ],
+            "primary_category": "cs.LG",
+            "doi": null,
+            "journal_ref": null,
+            "comment": "NeurIPS 2023 Datasets and Benchmarks"
+          }
+        ]
+      }
+    }
+  }
+}

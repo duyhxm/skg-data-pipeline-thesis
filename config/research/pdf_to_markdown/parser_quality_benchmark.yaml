@@ -1,0 +1,7 @@
+experiment_id: pdf_to_markdown.parser_quality_benchmark.v1
+task: pdf_to_markdown
+model_id: pdfmd.gpt4o-mini
+dataset_uri: data/06_benchmarks/pdf_to_markdown/parser_quality_benchmark.jsonl
+output_dir: output/experiments/pdf_to_markdown/parser_quality_benchmark
+random_seed: 42
+description: Benchmark run for parser quality comparison against the baseline.

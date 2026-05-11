@@ -1,0 +1,44 @@
+version: "2.0"
+source: "openreview"
+venue: "neurips"
+venue_label: "NeurIPS"
+description: "Neural Information Processing Systems"
+
+supported_years:
+  - 2021
+  - 2022
+  - 2023
+  - 2024
+
+api_by_year:
+  "2021": "v1"
+  "2022": "v1"
+  "2023": "v2"
+  "2024": "v2"
+
+venue_ids_by_year_track:
+  "2021":
+    conference:
+      - "NeurIPS.cc/2021/Conference"
+    datasets_and_benchmarks:
+      - "NeurIPS.cc/2021/Track/Datasets_and_Benchmarks/Round1"
+      - "NeurIPS.cc/2021/Track/Datasets_and_Benchmarks/Round2"
+  "2022":
+    conference:
+      - "NeurIPS.cc/2022/Conference"
+    datasets_and_benchmarks:
+      - "NeurIPS.cc/2022/Track/Datasets_and_Benchmarks"
+  "2023":
+    conference:
+      - "NeurIPS.cc/2023/Conference"
+    datasets_and_benchmarks:
+      - "NeurIPS.cc/2023/Track/Datasets_and_Benchmarks"
+  "2024":
+    conference:
+      - "NeurIPS.cc/2024/Conference"
+    datasets_and_benchmarks:
+      - "NeurIPS.cc/2024/Datasets_and_Benchmarks_Track"
+
+defaults:
+  venue_type: "conference"
+  source_name: "openreview"

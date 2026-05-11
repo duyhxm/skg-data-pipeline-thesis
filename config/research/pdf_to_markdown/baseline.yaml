@@ -1,0 +1,7 @@
+experiment_id: pdf_to_markdown.baseline.v1
+task: pdf_to_markdown
+model_id: pdfmd.grobid
+dataset_uri: data/06_benchmarks/pdf_to_markdown/baseline.jsonl
+output_dir: output/experiments/pdf_to_markdown/baseline
+random_seed: 42
+description: Baseline parser quality run using Grobid defaults.

@@ -1,0 +1,104 @@
+execution:
+  strategy: sequential
+
+####################################
+# OFFICIAL olmOCR-Bench Configuration
+#
+# Dataset: https://huggingface.co/datasets/allenai/olmOCR-bench
+# Paper: 2502.18443 (AllenAI - Official Benchmark)
+# NOTE: Using only arxiv_math split (other splits have schema mismatch on HF)
+# TODO: Monitor HF dataset for schema fix, then revert to multi-split
+####################################
+
+dataset:
+  # ✅ OFFICIAL SOURCE FROM HUGGINGFACE
+  name: allenai/olmOCR-bench
+  config_name: olmocr-bench
+  description: Official olmOCR-Bench dataset from AllenAI (2502.18443)
+  seed: 20260414
+  id_field: pdf
+  manifest_dir: data/06_benchmarks/olmocr_bench/manifests
+
+  # ✅ PROFILE: local_debug (dry-run mode, 5 files total)
+  tiers:
+    local_debug:
+      # Workaround: arxiv_math only (HF schema issue with other splits)
+      splits:
+        - arxiv_math
+      max_files: 5
+      cache_dir: data/06_benchmarks/olmocr_bench/cache
+      pdf_dir: data/06_benchmarks/olmocr_bench/pdfs
+      bench_data_dir: data/06_benchmarks/olmocr_bench/bench_data
+      selection_mode: digital_born_only
+      markdown_dir: data/06_benchmarks/olmocr_bench/markdown
+
+    # ✅ PROFILE: vps_full (official run mode, 100 files)
+    vps_full:
+      # Workaround: arxiv_math only (HF schema issue with other splits)
+      splits:
+        - arxiv_math
+      max_files: 100
+      cache_dir: data/06_benchmarks/olmocr_bench/cache
+      pdf_dir: data/06_benchmarks/olmocr_bench/pdfs
+      bench_data_dir: data/06_benchmarks/olmocr_bench/bench_data
+      selection_mode: digital_born_only
+      markdown_dir: data/06_benchmarks/olmocr_bench/markdown
+
+profiles:
+  local_debug:
+    device: cpu
+    max_files: 5  # Updated: 1 file per split × 5 digital-born splits
+    dry_run: true  # ✅ NEW: Mark as non-official run
+    models:
+      - marker_stub
+    model_options:
+      marker_stub:
+        mode: local_debug
+      marker_pdf:
+        mode: local_debug
+      docling:
+        mode: api
+        llm_enabled: false
+        timeout_seconds: 120
+      smoldocling:
+        mode: local_debug
+      opendataloader_pdf:
+        mode: local_debug
+      mineru:
+        mode: local_debug
+      chandra_ocr_2:
+        mode: local_debug
+
+  vps_full:
+    device: cuda
+    max_files: 100  # ✅ Updated: Official 100-file run
+    dry_run: false  # ✅ NEW: Mark as official run
+    models:
+      - marker_pdf
+      - docling
+      - smoldocling
+      - opendataloader_pdf
+      - mineru
+      - chandra_ocr_2
+    model_options:
+      marker_pdf:
+        mode: vps_full
+      docling:
+        mode: api
+        llm_enabled: false
+        timeout_seconds: 120
+      smoldocling:
+        mode: vps_full
+      opendataloader_pdf:
+        mode: vps_full
+      mineru:
+        mode: vps_full
+      chandra_ocr_2:
+        mode: vps_full
+
+# ✅ NEW SECTION: Benchmark runner + harness config
+benchmark:
+  harness_mode: strict  # Fail-fast on missing harness or invalid structure
+  output_format: json   # Result artifacts in JSON
+  confidence_level: 0.95
+  bootstrap_samples: 1000

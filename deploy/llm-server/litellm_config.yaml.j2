@@ -1,0 +1,10 @@
+model_list:
+{% for model in models %}
+  - model_name: {{ model.name }}
+    litellm_params:
+      model: hosted_vllm/{{ model.name }}
+      api_base: http://vllm-{{ model.name }}:{{ model.port }}/v1
+{% endfor %}
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY

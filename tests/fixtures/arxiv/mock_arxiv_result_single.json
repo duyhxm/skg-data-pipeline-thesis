@@ -1,0 +1,19 @@
+[
+  {
+    "short_id": "2104.02341v3",
+    "entry_id": "http://arxiv.org/abs/2104.02341v3",
+    "title": "Attention Is All You Need",
+    "authors": ["Ashish Vaswani", "Noam Shazeer", "Niki Parmar"],
+    "summary": "A transformer architecture paper.",
+    "published": "2021-04-06T00:00:00+00:00",
+    "updated": "2021-06-01T00:00:00+00:00",
+    "primary_category": "cs.AI",
+    "categories": ["cs.AI", "cs.LG"],
+    "doi": "10.1000/example",
+    "journal_ref": null,
+    "comment": null,
+    "pdf_url": "http://arxiv.org/pdf/2104.02341v3",
+    "links": ["http://arxiv.org/abs/2104.02341v3"],
+    "search_strategy": "exact_title_and_first_author"
+  }
+]
